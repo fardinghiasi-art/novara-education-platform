@@ -138,6 +138,7 @@
     document.documentElement.lang = lang === "fa" ? "fa-AF" : lang === "ps" ? "ps-AF" : "en";
     document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
     document.body.classList.toggle("rtl", lang !== "en");
+    document.querySelectorAll("[data-en][data-fa][data-ps]").forEach((el) => { el.textContent = el.dataset[lang] || el.dataset.en; });
     document.querySelectorAll("nav a").forEach((a, i) => { if (t.nav[i]) a.textContent = t.nav[i]; });
     document.querySelectorAll(".topline span").forEach((el, i) => { if (t.topline[i]) el.textContent = t.topline[i]; });
     put(".hero-copy>small",t.heroEyebrow); put(".hero h1",t.heroTitle,true);
