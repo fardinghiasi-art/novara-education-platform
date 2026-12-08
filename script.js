@@ -1,1 +1,163 @@
-const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();const picker=document.getElementById("language");const copy={en:{},fa:{about:"درباره ما",programs:"برنامه‌ها",library:"انتشارات",contact:"تماس"},ps:{about:"زموږ په اړه",programs:"پروګرامونه",library:"خپرونې",contact:"اړیکه"}};if(picker){picker.addEventListener("change",()=>{const lang=picker.value;document.documentElement.lang=lang;document.documentElement.dir="ltr";document.querySelectorAll("nav a[data-"+lang+"]").forEach(a=>a.textContent=a.dataset[lang]);});}
+(() => {
+  "use strict";
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
+
+  const picker = document.getElementById("language");
+  if (!picker) return;
+
+  const translations = {
+    en: {
+      nav: ["About", "Programs", "Publications", "Founder", "Contact"],
+      topline: ["EDUCATION WITHOUT BOUNDARIES", "LEARN BEYOND LIMITS"],
+      heroEyebrow: "01 — LEARNING WITHOUT BOUNDARIES",
+      heroTitle: "Your next chapter<br><em>starts here.</em>",
+      heroText: "A modern learning initiative designed to bring structured education, practical skills and original learning resources closer to every learner — wherever they are.",
+      heroButton: "Discover NOVARA ",
+      heroNote: "KNOWLEDGE · POSSIBILITY · FUTURE",
+      heroFoot: "EDUCATION WITHOUT BOUNDARIES. OPPORTUNITY WITHOUT LIMITS.",
+      aboutEyebrow: "02 — THE NOVARA APPROACH",
+      aboutTitle: "Learning should open doors — <em>not create walls.</em>",
+      aboutP1: "NOVARA is an independent educational initiative founded by Fardin Ghiasi. It is being developed as a home for accessible learning programs, original publications and practical educational projects.",
+      aboutP2: "With an Afghanistan-aware perspective and an international outlook, NOVARA aims to connect clear learning pathways with the confidence and skills people use in everyday life.",
+      programsEyebrow: "03 — LEARNING PROGRAMS",
+      programsTitle: "A place to begin.<br><em>A path to become.</em>",
+      programsIntro: "NOVARA's learning pathways are being developed in stages. The following areas describe the platform's educational direction; availability will be announced as each program is ready.",
+      cards: [
+        ["01 / LANGUAGE","English & Communication","Planned speaking, thinking and communication development, with structured practice and learner-centred activities.","PROGRAM IN DEVELOPMENT"],
+        ["02 / LEARNING","Foundational Education","Learning resources designed to support essential knowledge, confidence and progression from the first steps onward.","CONTENT IN DEVELOPMENT"],
+        ["03 / PROFESSIONAL","Skills & Growth","Future learning experiences focused on communication, personal development and practical skills.","PLANNED"],
+        ["04 / COMMUNITY","Educational Projects","Collaborative activities and initiatives that encourage participation, ideas and learning beyond the classroom.","PLANNED"]
+      ],
+      libraryEyebrow: "04 — NOVARA PUBLICATIONS",
+      libraryTitle: "Ideas worth learning.<br><em>Knowledge worth sharing.</em>",
+      libraryText: "NOVARA is developing original student books, workbooks and practical learning materials. Publication information and sample resources will be added here as editions are finalized.",
+      publicationNote: "FEATURED PROJECT · ENGLISH LEARNING",
+      bookSub: "THE ART OF SPEAKING, THINKING & COMMUNICATING",
+      bookStatus: "STUDENT BOOK PROJECT",
+      founderEyebrow: "05 — LEADERSHIP",
+      founderTitle: "Built with purpose.<br><em>Led by a love of learning.</em>",
+      founderRole: "Founder & Project Director, NOVARA",
+      founderText: "NOVARA was founded with the aim of creating accessible, thoughtful and high-quality educational experiences. The platform brings together a long-term vision for language learning, communication development and original educational publishing.",
+      contactEyebrow: "06 — START A CONVERSATION",
+      contactTitle: "Let's make room for <em>what's next.</em>",
+      contactText: "Interested in learning with NOVARA, exploring a collaboration or sharing an educational idea? We welcome thoughtful enquiries and future partnerships.",
+      contactNote: "Official contact channels will be published here once they are verified.",
+      footerRights: "NOVARA. All rights reserved.",
+      backTop: "Back to top ↑"
+    },
+    fa: {
+      nav: ["درباره ما","برنامه‌ها","انتشارات","بنیان‌گذار","تماس"],
+      topline: ["آموزش بدون مرز","فراتر از محدودیت‌ها بیاموزید"],
+      heroEyebrow: "۰۱ — یادگیری بدون مرز",
+      heroTitle: "فصل تازه زندگی آموزشی شما<br><em>از اینجا آغاز می‌شود.</em>",
+      heroText: "یک ابتکار آموزشی نوین برای نزدیک‌ساختن آموزش ساختارمند، مهارت‌های کاربردی و منابع آموزشی اصیل به هر یادگیرنده، در هر کجا.",
+      heroButton: "با نووارا آشنا شوید ",
+      heroNote: "دانش · فرصت · آینده",
+      heroFoot: "آموزش بدون مرز؛ فرصت بدون محدودیت.",
+      aboutEyebrow: "۰۲ — رویکرد نووارا",
+      aboutTitle: "یادگیری باید درها را بگشاید، <em>نه دیوارها را.</em>",
+      aboutP1: "نووارا یک ابتکار آموزشی مستقل است که توسط فردین غیاثی بنیان‌گذاری شده است. این مجموعه با هدف فراهم‌سازی برنامه‌های آموزشی دسترس‌پذیر، انتشارات اصیل و پروژه‌های کاربردی آموزشی در حال توسعه است.",
+      aboutP2: "نووارا با درنظرداشت واقعیت‌های افغانستان و نگاهی جهانی، می‌کوشد مسیرهای روشن یادگیری را با اعتمادبه‌نفس و مهارت‌های مورد نیاز زندگی روزمره پیوند دهد.",
+      programsEyebrow: "۰۳ — برنامه‌های آموزشی",
+      programsTitle: "نقطه‌ای برای آغاز؛<br><em>مسیرى برای رشد.</em>",
+      programsIntro: "مسیرهای آموزشی نووارا به‌گونه مرحله‌ای در حال توسعه‌اند. بخش‌های زیر جهت‌گیری آموزشی این پلتفرم را نشان می‌دهند؛ زمان دسترسی به هر برنامه پس از آماده‌شدن آن اعلام خواهد شد.",
+      cards: [
+        ["۰۱ / زبان","زبان انگلیسی و ارتباطات","برنامه‌ای در دست توسعه برای تقویت صحبت‌کردن، تفکر و مهارت‌های ارتباطی با تمرین‌های منظم و فعالیت‌های یادگیرنده‌محور.","در حال توسعه"],
+        ["۰۲ / یادگیری","آموزش‌های بنیادی","منابع آموزشی برای تقویت دانش اساسی، اعتمادبه‌نفس و پیشرفت از نخستین گام‌ها.","محتوا در حال آماده‌سازی"],
+        ["۰۳ / حرفه‌ای","مهارت‌ها و رشد","تجربه‌های آموزشی آینده با تمرکز بر ارتباطات، رشد فردی و مهارت‌های کاربردی.","در برنامه آینده"],
+        ["۰۴ / جامعه","پروژه‌های آموزشی","فعالیت‌ها و ابتکارهای مشترک برای تشویق مشارکت، خلاقیت و یادگیری فراتر از صنف.","در برنامه آینده"]
+      ],
+      libraryEyebrow: "۰۴ — انتشارات نووارا",
+      libraryTitle: "اندیشه‌هایی برای آموختن؛<br><em>دانشی برای شریک‌ساختن.</em>",
+      libraryText: "نووارا در حال توسعه کتاب‌های درسی، کتاب‌های تمرین و منابع کاربردی آموزشی است. اطلاعات نشر و نمونه منابع پس از نهایی‌شدن نسخه‌ها در این بخش افزوده خواهد شد.",
+      publicationNote: "پروژه ویژه · آموزش زبان انگلیسی",
+      bookSub: "هنر صحبت‌کردن، اندیشیدن و ارتباط برقرارکردن",
+      bookStatus: "پروژه کتاب درسی",
+      founderEyebrow: "۰۵ — رهبری",
+      founderTitle: "با هدفی روشن ساخته شده؛<br><em>با عشق به یادگیری رهبری می‌شود.</em>",
+      founderRole: "بنیان‌گذار و مدیر پروژه نووارا",
+      founderText: "نووارا با هدف ایجاد تجربه‌های آموزشی باکیفیت، سنجیده و دسترس‌پذیر بنیان‌گذاری شده است. این پلتفرم چشم‌اندازی درازمدت برای آموزش زبان، توسعه مهارت‌های ارتباطی و نشر آثار آموزشی اصیل را دنبال می‌کند.",
+      contactEyebrow: "۰۶ — آغاز گفتگو",
+      contactTitle: "برای آنچه در پیش است، <em>جایی باز کنیم.</em>",
+      contactText: "می‌خواهید با نووارا یاد بگیرید، درباره همکاری گفتگو کنید یا ایده‌ای آموزشی شریک سازید؟ از پیام‌ها و پیشنهادهای سازنده شما استقبال می‌کنیم.",
+      contactNote: "راه‌های رسمی تماس پس از تأیید، در همین بخش نشر خواهد شد.",
+      footerRights: "نووارا. تمامی حقوق محفوظ است.",
+      backTop: "بازگشت به بالا ↑"
+    },
+    ps: {
+      nav: ["زموږ په اړه","پروګرامونه","خپرونې","بنسټګر","اړیکه"],
+      topline: ["له پولو پرته زده کړه","له محدودیتونو هاخوا زده کړه"],
+      heroEyebrow: "۰۱ — له پولو پرته زده کړه",
+      heroTitle: "ستاسو نوی پړاو<br><em>له همدې ځایه پیلېږي.</em>",
+      heroText: "یو نوښتګر ښوونیز نوښت چې موخه یې هر زده‌کوونکي ته، هر چېرې وي، منظمې زده کړې، عملي مهارتونه او اصلي ښوونیزې سرچینې ورنږدې کول دي.",
+      heroButton: "له نووارا سره بلد شئ ",
+      heroNote: "پوهه · فرصت · راتلونکی",
+      heroFoot: "له پولو پرته زده کړه؛ له محدودیتونو پرته فرصتونه.",
+      aboutEyebrow: "۰۲ — د نووارا تګلاره",
+      aboutTitle: "زده کړه باید دروازې پرانیزي، <em>نه دېوالونه جوړ کړي.</em>",
+      aboutP1: "نووارا یو خپلواک ښوونیز نوښت دی چې فردین غیاثي بنسټ ایښی دی. دا نوښت د لاسرسي وړ زده‌کړیزو پروګرامونو، اصلي خپرونو او عملي ښوونیزو پروژو د کور په توګه د پراختیا په حال کې دی.",
+      aboutP2: "نووارا د افغانستان شرایط په پام کې نیسي او نړیوال لیدلوری لري؛ موخه یې د زده کړې روښانه لارې له هغو مهارتونو او باور سره نښلول دي چې خلک یې په ورځني ژوند کې کاروي.",
+      programsEyebrow: "۰۳ — ښوونیز پروګرامونه",
+      programsTitle: "د پیل لپاره یو ځای؛<br><em>د ودې لپاره یوه لار.</em>",
+      programsIntro: "د نووارا د زده کړې لارې په پړاوونو کې جوړېږي. لاندې برخې د دې پلاتفورم ښوونیز لوری ښيي؛ د هر پروګرام د چمتو کېدو پر مهال به یې د لاسرسي خبر ورکړل شي.",
+      cards: [
+        ["۰۱ / ژبه","انګلیسي او اړیکې","د خبرو، فکر او اړیکو د مهارتونو د پیاوړتیا لپاره د منظم تمرین او زده‌کوونکي‌محورو فعالیتونو پلان شوی پروګرام.","د پراختیا په حال کې"],
+        ["۰۲ / زده کړه","بنسټیزه زده کړه","ښوونیزې سرچینې چې د بنسټیزې پوهې، باور او له لومړنیو ګامونو څخه د پرمختګ ملاتړ کوي.","منځپانګه چمتو کېږي"],
+        ["۰۳ / مسلکي","مهارتونه او وده","راتلونکي زده‌کړیز فرصتونه چې پر اړیکو، شخصي پرمختګ او عملي مهارتونو تمرکز لري.","په پلان کې"],
+        ["۰۴ / ټولنه","ښوونیزې پروژې","ګډ فعالیتونه او نوښتونه چې ګډون، نظریې او له ټولګي بهر زده کړه هڅوي.","په پلان کې"]
+      ],
+      libraryEyebrow: "۰۴ — د نووارا خپرونې",
+      libraryTitle: "د زده کړې وړ نظریې؛<br><em>د شریکولو وړ پوهه.</em>",
+      libraryText: "نووارا د زده‌کوونکو کتابونه، تمریني کتابونه او عملي ښوونیزې سرچینې چمتو کوي. د خپرونو معلومات او بېلګې به د نسخو له وروستي کېدو وروسته دلته خپرې شي.",
+      publicationNote: "ځانګړې پروژه · د انګلیسي زده کړه",
+      bookSub: "د خبرو، فکر او اړیکو هنر",
+      bookStatus: "د زده‌کوونکي کتاب پروژه",
+      founderEyebrow: "۰۵ — مشري",
+      founderTitle: "د روښانه موخې لپاره جوړ شوی؛<br><em>د زده کړې مینه یې لارښود ده.</em>",
+      founderRole: "د نووارا بنسټګر او د پروژې مشر",
+      founderText: "نووارا د لاسرسي وړ، سنجول شوو او لوړکیفیته ښوونیزو تجربو د رامنځته کولو په موخه بنسټ اېښودل شوی. دا پلاتفورم د ژبې زده کړې، د اړیکو د مهارتونو پراختیا او د اصلي ښوونیزو خپرونو اوږدمهاله لیدلوری سره یوځای کوي.",
+      contactEyebrow: "۰۶ — خبرې پیل کړئ",
+      contactTitle: "د راتلونکي لپاره <em>ځای جوړ کړو.</em>",
+      contactText: "غواړئ له نووارا سره زده کړه وکړئ، د همکارۍ په اړه خبرې وکړئ یا ښوونیزه نظریه شریکه کړئ؟ ستاسو له رغنده پیغامونو او راتلونکو همکاریو هرکلی کوو.",
+      contactNote: "د اړیکو رسمي لارې به تر تایید وروسته دلته خپرې شي.",
+      footerRights: "نووارا. ټول حقوق خوندي دي.",
+      backTop: "بېرته سر ته ↑"
+    }
+  };
+
+  function put(selector, value, html = false) {
+    const el = document.querySelector(selector);
+    if (!el) return;
+    if (html) el.innerHTML = value;
+    else el.textContent = value;
+  }
+
+  function applyLanguage(lang) {
+    const t = translations[lang] || translations.en;
+    document.documentElement.lang = lang === "fa" ? "fa-AF" : lang === "ps" ? "ps-AF" : "en";
+    document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+    document.body.classList.toggle("rtl", lang !== "en");
+    document.querySelectorAll("nav a").forEach((a, i) => { if (t.nav[i]) a.textContent = t.nav[i]; });
+    document.querySelectorAll(".topline span").forEach((el, i) => { if (t.topline[i]) el.textContent = t.topline[i]; });
+    put(".hero-copy>small",t.heroEyebrow); put(".hero h1",t.heroTitle,true);
+    put(".hero-copy>p",t.heroText);
+    const btn=document.querySelector(".hero .btn");
+    if(btn){btn.firstChild.nodeValue=t.heroButton; const arrow=btn.querySelector("span"); if(arrow) arrow.textContent="↗";}
+    put(".art-note",t.heroNote); put(".hero-foot",t.heroFoot);
+    put("#about>small",t.aboutEyebrow); put("#about h2",t.aboutTitle,true);
+    const aboutPs=document.querySelectorAll("#about .split>div p");
+    if(aboutPs[0])aboutPs[0].textContent=t.aboutP1;if(aboutPs[1])aboutPs[1].textContent=t.aboutP2;
+    put("#programs>small",t.programsEyebrow); put("#programs>h2",t.programsTitle,true); put(".section-intro",t.programsIntro);
+    document.querySelectorAll(".grid article").forEach((card,i)=>{const d=t.cards[i];if(!d)return;const label=card.querySelector("label"),h=card.querySelector("h3"),p=card.querySelector("p"),s=card.querySelector(".status");if(label)label.textContent=d[0];if(h)h.textContent=d[1];if(p)p.textContent=d[2];if(s)s.textContent=d[3];});
+    put("#library>div>small",t.libraryEyebrow);put("#library h2",t.libraryTitle,true);put("#library p",t.libraryText);put(".publication-note",t.publicationNote);put(".bookcover small",t.bookSub);put(".bookcover i",t.bookStatus);
+    put("#founder>small",t.founderEyebrow);put("#founder h2",t.founderTitle,true);put(".founder .role",t.founderRole);put(".founder .split>div p:not(.role)",t.founderText);
+    put("#contact>small",t.contactEyebrow);put("#contact h2",t.contactTitle,true);put("#contact .split>div p:first-child",t.contactText);put(".contact-note",t.contactNote);
+    const footerSpan=document.querySelector("footer>span");if(footerSpan){footerSpan.textContent="© "+new Date().getFullYear()+" "+t.footerRights;}
+    const back=document.querySelector("footer>a:last-child");if(back)back.textContent=t.backTop;
+    picker.value=lang;
+  }
+
+  picker.addEventListener("change", () => applyLanguage(picker.value));
+  applyLanguage(picker.value || "en");
+})();
