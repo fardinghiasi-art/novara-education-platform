@@ -8,3 +8,5 @@
 .founder .role{color:#a48655;font-size:13px;font-weight:bold}
 .contact-note{padding:15px 18px;border-left:2px solid var(--gold);background:#f5f1e8;font-size:12px!important}
 @media(max-width:760px){nav{flex-wrap:wrap;justify-content:flex-start;column-gap:18px;row-gap:8px}nav a{font-size:10px}.section-intro{margin-top:-5px}}
+
+html[dir="rtl"] body{font-family:Tahoma,Arial,sans-serif}html[dir="rtl"] .topline,html[dir="rtl"] header,html[dir="rtl"] footer{direction:rtl}html[dir="rtl"] nav{direction:rtl}html[dir="rtl"] .hero{direction:rtl}html[dir="rtl"] .hero-copy,html[dir="rtl"] .section,html[dir="rtl"] .split,html[dir="rtl"] .grid article,html[dir="rtl"] .library{ text-align:right}html[dir="rtl"] .split{direction:rtl}html[dir="rtl"] .contact-note{border-left:0;border-right:2px solid var(--gold)}html[dir="rtl"] .hero-foot{left:auto;right:11%}html[dir="rtl"] .bookcover{border-left:0;border-right:5px solid var(--gold)}@media(max-width:760px){html[dir="rtl"] .hero-foot{right:8%;left:auto}}
