@@ -8,7 +8,7 @@
 
   const translations = {
     en: {
-      nav: ["About", "Programs", "Publications", "Founder", "Contact"],
+      nav: ["About", "Learning Hub", "Publications", "Founder", "Contact"],
       topline: ["EDUCATION WITHOUT BOUNDARIES", "LEARN BEYOND LIMITS"],
       heroEyebrow: "01 — LEARNING WITHOUT BOUNDARIES",
       heroTitle: "Your next chapter<br><em>starts here.</em>",
@@ -47,7 +47,7 @@
       backTop: "Back to top ↑"
     },
     fa: {
-      nav: ["درباره ما","برنامه‌ها","انتشارات","بنیان‌گذار","تماس"],
+      nav: ["درباره ما","مرکز آموزش","انتشارات","بنیان‌گذار","تماس"],
       topline: ["آموزش بدون مرز","فراتر از محدودیت‌ها بیاموزید"],
       heroEyebrow: "۰۱ — یادگیری بدون مرز",
       heroTitle: "فصل تازه زندگی آموزشی شما<br><em>از اینجا آغاز می‌شود.</em>",
@@ -86,7 +86,7 @@
       backTop: "بازگشت به بالا ↑"
     },
     ps: {
-      nav: ["زموږ په اړه","پروګرامونه","خپرونې","بنسټګر","اړیکه"],
+      nav: ["زموږ په اړه","د زده‌کړې مرکز","خپرونې","بنسټګر","اړیکه"],
       topline: ["له پولو پرته زده کړه","له محدودیتونو هاخوا زده کړه"],
       heroEyebrow: "۰۱ — له پولو پرته زده کړه",
       heroTitle: "ستاسو نوی پړاو<br><em>له همدې ځایه پیلېږي.</em>",
