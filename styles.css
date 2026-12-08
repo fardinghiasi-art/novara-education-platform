@@ -10,3 +10,20 @@
 @media(max-width:760px){nav{flex-wrap:wrap;justify-content:flex-start;column-gap:18px;row-gap:8px}nav a{font-size:10px}.section-intro{margin-top:-5px}}
 
 html[dir="rtl"] body{font-family:Tahoma,Arial,sans-serif}html[dir="rtl"] .topline,html[dir="rtl"] header,html[dir="rtl"] footer{direction:rtl}html[dir="rtl"] nav{direction:rtl}html[dir="rtl"] .hero{direction:rtl}html[dir="rtl"] .hero-copy,html[dir="rtl"] .section,html[dir="rtl"] .split,html[dir="rtl"] .grid article,html[dir="rtl"] .library{ text-align:right}html[dir="rtl"] .split{direction:rtl}html[dir="rtl"] .contact-note{border-left:0;border-right:2px solid var(--gold)}html[dir="rtl"] .hero-foot{left:auto;right:11%}html[dir="rtl"] .bookcover{border-left:0;border-right:5px solid var(--gold)}@media(max-width:760px){html[dir="rtl"] .hero-foot{right:8%;left:auto}}
+/* Accessible navigation and NOVARA development roadmap */
+.skip-link{position:absolute;top:-60px;left:12px;background:var(--navy);color:white;padding:10px 14px;z-index:20}
+.skip-link:focus{top:10px}
+.roadmap{background:#fbfaf6}
+.roadmap>h2{margin:22px 0}
+.milestones{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}
+.milestones article{background:#fffdf8;border:1px solid #e9e3d7;padding:26px;min-height:245px;display:flex;flex-direction:column}
+.milestones article>span{font:italic 28px Georgia;color:var(--gold)}
+.milestones h3{font:25px Georgia;color:var(--navy);margin:22px 0 8px}
+.milestones p{font-size:12px;line-height:1.9;margin:0 0 20px}
+.milestone-state{font-size:8px;letter-spacing:.12em;color:#967b4f;margin-top:auto;padding-top:13px;border-top:1px solid #e9e3d7}
+.transparency{display:flex;align-items:center;justify-content:space-between;gap:25px;margin-top:24px;padding:22px 25px;background:var(--navy);color:white}
+.transparency strong{font:22px Georgia;color:#e1c99f}
+.transparency p{font-size:11px;color:#d0d4db;margin:5px 0 0}
+.text-link{color:#e1c99f;font-size:11px;text-decoration:none;border-bottom:1px solid #a98b5a;padding-bottom:5px;white-space:nowrap}
+footer{gap:18px;flex-wrap:wrap}
+@media(max-width:760px){.milestones{grid-template-columns:1fr}.milestones article{min-height:0}.transparency{align-items:flex-start;flex-direction:column}footer{justify-content:center}}
