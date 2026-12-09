@@ -48,3 +48,8 @@ footer{gap:18px;flex-wrap:wrap}
 @media(max-width:760px){.founder-hero-art{height:330px;margin:25px auto 0;max-width:100%}.learning-moment,.founder-layout{grid-template-columns:1fr;gap:25px}.learning-moment img{height:290px}.founder-photo img{height:360px}.founder-copy h2{font-size:34px}}
 html[dir="rtl"] .founder-principle{border-left:0;border-right:2px solid #c5a46a}
 html[dir="rtl"] .founder-hero-art .photo-caption{left:0;right:0}
+
+/* Course links are full-card navigation targets */
+.unit{color:inherit;text-decoration:none;cursor:pointer;transition:border-color .15s,transform .15s}
+.unit:hover{border-color:#c5a46a;transform:translateY(-1px)}
+.unit:focus-visible{outline:2px solid #9b7c4c;outline-offset:2px}
