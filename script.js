@@ -159,6 +159,8 @@
     picker.value=lang;
   }
 
-  picker.addEventListener("change", () => applyLanguage(picker.value));
+  const savedLanguage = localStorage.getItem("novara-language");
+  if (savedLanguage && translations[savedLanguage]) picker.value = savedLanguage;
+  picker.addEventListener("change", () => { localStorage.setItem("novara-language", picker.value); applyLanguage(picker.value); });
   applyLanguage(picker.value || "en");
 })();
