@@ -37,7 +37,7 @@
       bookStatus: "STUDENT BOOK PROJECT",
       founderEyebrow: "05 — LEADERSHIP",
       founderTitle: "Built with purpose.<br><em>Led by a love of learning.</em>",
-      founderRole: "Founder & Project Director, NOVARA",
+      founderRole: "Educator · Educational Development Advocate · Founder of NOVARA",
       founderText: "NOVARA was founded with the aim of creating accessible, thoughtful and high-quality educational experiences. The platform brings together a long-term vision for language learning, communication development and original educational publishing.",
       contactEyebrow: "06 — START A CONVERSATION",
       contactTitle: "Let's make room for <em>what's next.</em>",
@@ -76,7 +76,7 @@
       bookStatus: "پروژه کتاب درسی",
       founderEyebrow: "۰۵ — رهبری",
       founderTitle: "با هدفی روشن ساخته شده؛<br><em>با عشق به یادگیری رهبری می‌شود.</em>",
-      founderRole: "بنیان‌گذار و مدیر پروژه نووارا",
+      founderRole: "آموزگار · مدافع توسعه آموزش · بنیان‌گذار نووارا",
       founderText: "نووارا با هدف ایجاد تجربه‌های آموزشی باکیفیت، سنجیده و دسترس‌پذیر بنیان‌گذاری شده است. این پلتفرم چشم‌اندازی درازمدت برای آموزش زبان، توسعه مهارت‌های ارتباطی و نشر آثار آموزشی اصیل را دنبال می‌کند.",
       contactEyebrow: "۰۶ — آغاز گفتگو",
       contactTitle: "برای آنچه در پیش است، <em>جایی باز کنیم.</em>",
@@ -115,7 +115,7 @@
       bookStatus: "د زده‌کوونکي کتاب پروژه",
       founderEyebrow: "۰۵ — مشري",
       founderTitle: "د روښانه موخې لپاره جوړ شوی؛<br><em>د زده کړې مینه یې لارښود ده.</em>",
-      founderRole: "د نووارا بنسټګر او د پروژې مشر",
+      founderRole: "ښوونکی · د ښوونې او روزنې د پراختیا ملاتړی · د نووارا بنسټګر",
       founderText: "نووارا د لاسرسي وړ، سنجول شوو او لوړکیفیته ښوونیزو تجربو د رامنځته کولو په موخه بنسټ اېښودل شوی. دا پلاتفورم د ژبې زده کړې، د اړیکو د مهارتونو پراختیا او د اصلي ښوونیزو خپرونو اوږدمهاله لیدلوری سره یوځای کوي.",
       contactEyebrow: "۰۶ — خبرې پیل کړئ",
       contactTitle: "د راتلونکي لپاره <em>ځای جوړ کړو.</em>",
@@ -152,7 +152,7 @@
     put("#programs>small",t.programsEyebrow); put("#programs>h2",t.programsTitle,true); put(".section-intro",t.programsIntro);
     document.querySelectorAll(".grid article").forEach((card,i)=>{const d=t.cards[i];if(!d)return;const label=card.querySelector("label"),h=card.querySelector("h3"),p=card.querySelector("p"),s=card.querySelector(".status");if(label)label.textContent=d[0];if(h)h.textContent=d[1];if(p)p.textContent=d[2];if(s)s.textContent=d[3];});
     put("#library>div>small",t.libraryEyebrow);put("#library h2",t.libraryTitle,true);put("#library p",t.libraryText);put(".publication-note",t.publicationNote);put(".bookcover small",t.bookSub);put(".bookcover i",t.bookStatus);
-    put("#founder>small",t.founderEyebrow);put("#founder h2",t.founderTitle,true);put(".founder .role",t.founderRole);put(".founder .split>div p:not(.role)",t.founderText);
+    put("#founder>small",t.founderEyebrow);put("#founder h2",t.founderTitle,true);put(".founder .role",t.founderRole);put(".founder .founder-copy p:not(.role)",t.founderText);
     put("#contact>small",t.contactEyebrow);put("#contact h2",t.contactTitle,true);put("#contact .split>div p:first-child",t.contactText);put(".contact-note",t.contactNote);
     const footerSpan=document.querySelector("footer>span");if(footerSpan){footerSpan.textContent="© "+new Date().getFullYear()+" "+t.footerRights;}
     const back=document.querySelector("footer>a:last-child");if(back)back.textContent=t.backTop;
