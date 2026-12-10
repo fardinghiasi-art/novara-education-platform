@@ -53,3 +53,18 @@ html[dir="rtl"] .founder-hero-art .photo-caption{left:0;right:0}
 .unit{color:inherit;text-decoration:none;cursor:pointer;transition:border-color .15s,transform .15s}
 .unit:hover{border-color:#c5a46a;transform:translateY(-1px)}
 .unit:focus-visible{outline:2px solid #9b7c4c;outline-offset:2px}
+
+/* Founder biography page */
+.bio-hero{display:grid;grid-template-columns:1.1fr .75fr;gap:8%;align-items:center;padding:80px 11%;background:var(--cream)}
+.bio-hero h1{font:500 clamp(42px,6vw,70px)/1.05 Georgia,serif;color:var(--navy);margin:22px 0}
+.bio-hero>div>small,.bio-section>small,.founder-statement>small{font-size:10px;letter-spacing:.18em;color:#9a8055;font-weight:bold}
+.bio-hero p{max-width:580px;color:var(--muted);line-height:2}
+.bio-hero .bio-role{color:#9a8055;font-weight:bold;font-size:13px}
+.bio-hero img{width:100%;height:390px;object-fit:cover;object-position:center 25%;box-shadow:16px 16px 0 var(--gold)}
+.bio-section{max-width:1000px;margin:auto}
+.bio-section h2{font-size:clamp(34px,4vw,48px)}
+.bio-section p{max-width:780px}
+.founder-statement{background:var(--navy);color:white}
+.founder-statement h2{color:white;font-size:clamp(30px,4vw,48px);max-width:950px}
+.founder-statement p{color:#d7c49d}
+@media(max-width:760px){.bio-hero{grid-template-columns:1fr;padding:60px 8%;gap:25px}.bio-hero img{height:330px;max-width:420px}.bio-section{padding:65px 8%}}
