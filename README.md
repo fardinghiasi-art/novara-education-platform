@@ -1,2 +1,59 @@
-# novara-education-platform
-A multilingual digital learning platform empowering students in Afghanistan and worldwide through accessible, modern, and high-quality education
+# NOVARA — Learn Beyond Limits
+
+NOVARA is an emerging independent, multilingual learning initiative designed to make practical, accessible education easier to reach for learners in Afghanistan and around the world.
+
+**First learning pathway:** Foundation English  
+**Interface languages:** English, Dari, and Pashto  
+**Approach:** Mobile-first, low-bandwidth-aware, accessible, and privacy-conscious.
+
+> NOVARA is an independent educational initiative. No institutional partnership, accreditation, or endorsement is implied.
+
+## Start learning
+
+- **[Open the NOVARA website](https://fardinghiasi-art.github.io/novara-education-platform/)**
+- **[Enter the Learning Hub](https://fardinghiasi-art.github.io/novara-education-platform/learning-hub.html)**
+- **[Open Foundation English](https://fardinghiasi-art.github.io/novara-education-platform/foundation-course.html)**
+
+## Current learning content
+
+The Foundation English pilot currently contains 10 units:
+
+1. Alphabet
+2. Letter Sounds
+3. Hello
+4. My Name
+5. Numbers
+6. In the Classroom
+7. Everyday Words
+8. My First Sentences
+9. My First Conversation
+10. Review & Progress
+
+The course includes practice activities and browser-based progress tracking. At present, progress is stored locally in the learner's browser on that device; it is not yet synchronized to an online learner account.
+
+## Language and accessibility status
+
+- The website provides English, Dari, and Pashto interface options.
+- Translation and review of the complete Foundation English learning content is still in progress. Some early units have translated guidance; the full course should not yet be described as fully translated.
+- The project is being developed with mobile access, clear navigation, readable content, and lower-bandwidth use in mind.
+- Audio playback depends on browser and device speech support.
+
+## Development status
+
+NOVARA is an evolving pilot, not a finished or accredited institution. The live site is an early public version. Features that are not yet verified should be treated as in development.
+
+### Priority roadmap
+
+- [ ] Review the 10-unit learning path on mobile devices.
+- [ ] Complete and quality-check Dari and Pashto translations across all units.
+- [ ] Test practice activities, scoring, completion rules, and navigation.
+- [ ] Improve audio playback controls and accessibility feedback.
+- [ ] Add secure learner accounts and server-side progress synchronization.
+- [ ] Complete privacy, security, and deployment checks before wider promotion.
+- [ ] Prepare educator/content-editor workflows and the next course pathway.
+
+## Contributing and feedback
+
+Constructive feedback from learners and educators is welcome. Please use the repository's Issues section to report a problem or suggest an improvement.
+
+**NOVARA — Learn Beyond Limits.**
