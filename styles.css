@@ -68,3 +68,6 @@ html[dir="rtl"] .founder-hero-art .photo-caption{left:0;right:0}
 .founder-statement h2{color:white;font-size:clamp(30px,4vw,48px);max-width:950px}
 .founder-statement p{color:#d7c49d}
 @media(max-width:760px){.bio-hero{grid-template-columns:1fr;padding:60px 8%;gap:25px}.bio-hero img{height:330px;max-width:420px}.bio-section{padding:65px 8%}}
+
+/* Professional profile links */
+.social-links{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.social-links a{display:inline-flex;align-items:center;padding:10px 15px;border:1px solid #c5a46a;color:#111d35;text-decoration:none;font-size:11px;letter-spacing:.04em;transition:background .2s ease,color .2s ease}.social-links a:hover{background:#111d35;color:#fff}
