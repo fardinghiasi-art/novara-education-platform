@@ -139,3 +139,7 @@ html[dir="rtl"] .profile-portrait:before{left:auto;right:0}
 
 /* Respect learners' reduced-motion accessibility preference */
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Visible keyboard focus for accessible navigation and controls */
+:where(a,button,select,input,textarea,[tabindex]):focus-visible{outline:3px solid #1f6b52;outline-offset:3px}
+:where(button,select,input,textarea):disabled{cursor:not-allowed}
