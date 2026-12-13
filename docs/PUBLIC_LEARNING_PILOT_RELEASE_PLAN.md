@@ -48,7 +48,7 @@ Anyone should be able to discover NOVARA, open the Learning Hub, and study the a
 - [ ] Do not imply accreditation, institutional partnership, endorsement, or measured learning impact without evidence and written authorization.
 
 ### 5. Organization-ready presentation
-- [ ] Prepare a concise project brief describing purpose, audience, current pilot, limitations, and opportunities for review or collaboration.
+- [x] Prepare a concise project brief describing purpose, audience, current pilot, limitations, and opportunities for review or collaboration.
 - [ ] Prepare an educator feedback route that does not collect sensitive learner information.
 - [ ] Gather documented, consent-based pilot feedback before making impact claims.
 - [ ] Preserve NOVARA's independent identity and clarify ownership and maintenance responsibilities before any transfer or donation.
@@ -62,6 +62,14 @@ Anyone should be able to discover NOVARA, open the Learning Hub, and study the a
 - Paid domain or hosting.
 
 These can be considered later if a demonstrated need, a maintenance plan, and appropriate privacy safeguards justify them.
+
+## Completed public identity and privacy work
+
+- [x] Publish a visitor-facing official links directory for the website, Learning Hub, course, founder biography and confirmed founder social profiles.
+- [x] Connect the public links directory and privacy notice from the main website footer.
+- [x] Add the new public pages to the sitemap.
+- [x] Update the repository README so the public website and learner entry point are clearly distinguished from the technical repository.
+- [ ] Verify the newly committed pages on the deployed GitHub Pages site after deployment completes.
 
 ## Release status
 
