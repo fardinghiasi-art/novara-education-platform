@@ -9,6 +9,7 @@ This is the maintenance record for the public destinations currently linked from
 - Foundation English pilot: https://fardinghiasi-art.github.io/novara-education-platform/foundation-course.html
 - Founder profile: https://fardinghiasi-art.github.io/novara-education-platform/fardin-ghiasi.html
 - Public links directory: https://fardinghiasi-art.github.io/novara-education-platform/official-links.html
+- Public project brief: https://fardinghiasi-art.github.io/novara-education-platform/project-brief.html
 - Privacy and data-use notice: https://fardinghiasi-art.github.io/novara-education-platform/privacy.html
 - GitHub project repository: https://github.com/fardinghiasi-art/novara-education-platform
 
