@@ -1,0 +1,51 @@
+name: Validate NOVARA Foundation course
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "foundation-course.html"
+      - ".github/workflows/validate-foundation-course.yml"
+  pull_request:
+    paths:
+      - "foundation-course.html"
+      - ".github/workflows/validate-foundation-course.yml"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate inline JavaScript syntax
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          html = Path("foundation-course.html").read_text(encoding="utf-8")
+          scripts = re.findall(r"<script>(.*?)</script>", html, flags=re.S)
+          if not scripts:
+              raise SystemExit("No inline course script found")
+          Path("/tmp/novara-course.js").write_text("\n".join(scripts), encoding="utf-8")
+          PY
+          node --check /tmp/novara-course.js
+      - name: Check Dari and Pashto coverage for all ten units
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          html = Path("foundation-course.html").read_text(encoding="utf-8")
+          for unit in range(1, 11):
+              marker = f"u{unit}:{{"
+              count = html.count(marker)
+              if count != 2:
+                  raise SystemExit(f"Expected Dari and Pashto translation for unit {unit}; found {count} definitions")
+          if "courseLessonTranslations[courseLanguage]" not in html:
+              raise SystemExit("Extended lesson translation lookup is missing")
+          print("Dari and Pashto translation entries found for all 10 units.")
+          PY
