@@ -1,25 +1,28 @@
 # NOVARA and Founder — Public Identity Links
 
-This file records the public links currently connected from the NOVARA website. It is a maintenance reference; it does not claim that every platform profile has been independently verified or that the profiles are official organizational accounts.
+This is the maintenance record for the public destinations currently linked from the NOVARA website. The visitor-facing directory is [Official Links](https://fardinghiasi-art.github.io/novara-education-platform/official-links.html).
 
 ## Main public destinations
 
 - NOVARA website: https://fardinghiasi-art.github.io/novara-education-platform/
-- NOVARA Learning Hub: https://fardinghiasi-art.github.io/novara-education-platform/learning-hub.html
+- Learning Hub: https://fardinghiasi-art.github.io/novara-education-platform/learning-hub.html
 - Foundation English pilot: https://fardinghiasi-art.github.io/novara-education-platform/foundation-course.html
 - Founder profile: https://fardinghiasi-art.github.io/novara-education-platform/fardin-ghiasi.html
-- GitHub project: https://github.com/fardinghiasi-art/novara-education-platform
+- Public links directory: https://fardinghiasi-art.github.io/novara-education-platform/official-links.html
+- Privacy and data-use notice: https://fardinghiasi-art.github.io/novara-education-platform/privacy.html
+- GitHub project repository: https://github.com/fardinghiasi-art/novara-education-platform
 
-## Fardin Ghiasi — public profiles currently linked
+## Fardin Ghiasi — founder's public profiles
 
 - LinkedIn: https://www.linkedin.com/in/fardin-ghiasi-49b3073a1
 - Facebook: https://www.facebook.com/share/1ENkYnKRdA/
 - YouTube: https://youtube.com/@fardin13ghiasi-s1k
 - GitHub: https://github.com/fardinghiasi-art
+- Professional email: fardinghiasi@icloud.com
 
-The same public profile links appear on the founder page and the main website. The founder page includes Person structured data with these profiles in its `sameAs` property.
+The founder's profile links are connected from the founder page, main website and public links directory. They are not presented as separate official NOVARA organization accounts.
 
-## Not added because no exact public URL was confirmed
+## Not added — no exact public URL/ownership confirmation
 
 - Instagram
 - X
@@ -27,16 +30,16 @@ The same public profile links appear on the founder page and the main website. T
 - WhatsApp channel or public contact link
 - A separate official NOVARA social-media page
 
-Do not invent profile URLs or link to similarly named accounts. Add a platform only after its exact public URL and account ownership are confirmed.
+Do not invent URLs or link to similarly named accounts. Add a platform only after the exact public URL and account ownership are confirmed.
 
 ## Image and privacy notes
 
-- The founder profile uses the existing colour portrait at `assets/founder-portrait.jpg`.
-- The education-in-practice section uses the existing `assets/learning-event.jpg`.
-- The founder portrait is not converted to black and white; its CSS filter is explicitly disabled on the founder page.
-- The public founder page uses the professional email address and does not display the personal mobile number.
-- Do not add personal or sensitive details, private contact information, or unapproved institutional logos.
+- Founder page uses the existing colour portrait at `assets/founder-portrait.jpg`.
+- The education-in-practice section uses `assets/learning-event.jpg`.
+- The portrait remains in natural colour.
+- Public founder contact uses the professional email address; personal mobile number is not published.
+- Do not add private contact information or unapproved institutional logos.
 
 ## Search visibility
 
-The site includes canonical URLs, a sitemap, robots.txt, social preview metadata, and Person structured data. Google indexing is not guaranteed. Search Console ownership verification and live URL inspection remain outstanding and require the account owner's action.
+The site includes canonical URLs, sitemap, robots.txt, social preview metadata and Person structured data. These are foundations, not a guarantee of Google indexing or rankings. Google Search Console ownership verification and live URL inspection remain outstanding and require the account owner's action.
