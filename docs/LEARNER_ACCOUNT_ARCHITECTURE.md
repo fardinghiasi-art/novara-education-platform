@@ -35,16 +35,11 @@ No service should be connected until the schema, RLS policies, account recovery,
 - created_at, updated_at: timestamps.
 - No public display name or sensitive demographic fields by default.
 
-### course_progress
-- id: UUID primary key.
-- learner_id: UUID; references the authentication user.
-- course_id: stable course identifier, initially foundation-english-module-01.
-- course_version: explicit content version used when progress was earned.
-- completed_units: array of validated unit identifiers, or normalized child rows if reporting needs grow.
-- unit_scores: bounded numeric scores keyed to validated unit identifiers; do not store free-text answers by default.
-- last_unit: validated unit identifier.
-- updated_at: server timestamp.
-- Unique constraint on (learner_id, course_id).
+### course_progress and unit_progress
+- `course_progress` stores one row per learner and course, with a course version and last unit.
+- `unit_progress` stores one row per course unit, with bounded score/question counts, pass state, and completion timestamp.
+- Both tables reference the authenticated learner; a composite foreign key keeps each unit row attached to that learner's course record.
+- Written practice and reflections are intentionally excluded from cloud storage.
 
 Do not store learners' written reflections or free-text answers in the cloud in the first release. If a later learning feature needs this, obtain informed consent and define retention/deletion rules first.
 
@@ -80,9 +75,9 @@ Use database constraints for allowed language codes, course identifiers, unit id
 
 ## 7. Phased delivery
 
-**Phase A — now:** Document the architecture and data boundaries. Keep the live course unchanged.  
-**Phase B:** Inspect the actual application source and existing Supabase project configuration; confirm whether a backend already exists and identify the correct integration point. Never print or commit secret values.  
-**Phase C:** Build schema and RLS in a non-production/test project, then run isolation tests.  
+**Phase A — completed:** Document the architecture and data boundaries; keep the live course unchanged.  
+**Phase B — draft prepared:** Add a Supabase SQL migration at `supabase/migrations/20261213000100_learner_progress.sql`. It defines the minimum tables, constraints, and per-learner RLS policies. It has not been applied to any Supabase project or tested against live accounts.  
+**Phase C:** Create a separate non-production Supabase project, apply the reviewed migration, and run isolation tests with two accounts.  
 **Phase D:** Implement optional sign-in and explicit local/server merge.  
 **Phase E:** Complete privacy, accessibility, recovery, deletion, and regression checks before public release.
 
