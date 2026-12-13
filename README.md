@@ -10,9 +10,9 @@ NOVARA is an emerging independent, multilingual learning initiative designed to 
 
 ## Start learning
 
-- **[Open the NOVARA website](https://fardinghiasi-art.github.io/novara-education-platform/)**
-- **[Enter the Learning Hub](https://fardinghiasi-art.github.io/novara-education-platform/learning-hub.html)**
-- **[Open Foundation English](https://fardinghiasi-art.github.io/novara-education-platform/foundation-course.html)**
+**[Enter the NOVARA Learning Hub](https://fardinghiasi-art.github.io/novara-education-platform/learning-hub.html)**
+
+The Learning Hub is the single recommended entry point for learners. Choose a pathway there to continue into its lessons.
 
 ## Current learning content
 
@@ -34,7 +34,7 @@ The course includes practice activities and browser-based progress tracking. At 
 ## Language and accessibility status
 
 - The website provides English, Dari, and Pashto interface options.
-- Dari and Pashto drafts now cover the learning guidance, vocabulary explanations, independent tasks, and quizzes for all 10 units. English model sentences and dialogues remain in English for language practice. Final native-speaker and educator review is still required before describing the translations as fully reviewed.
+- Dari and Pashto drafts cover the learning guidance, vocabulary explanations, independent tasks, and quizzes for all 10 units. English model sentences and dialogues remain in English for language practice. Automated coverage and JavaScript syntax checks passed in GitHub Actions; final native-speaker and educator review is still required before describing the translations as fully reviewed.
 - The project is being developed with mobile access, clear navigation, readable content, and lower-bandwidth use in mind.
 - Audio playback depends on browser and device speech support.
 
@@ -45,7 +45,7 @@ NOVARA is an evolving pilot, not a finished or accredited institution. The live 
 ### Priority roadmap
 
 - [ ] Review the 10-unit learning path on mobile devices.
-- [ ] Complete and quality-check Dari and Pashto translations across all units.
+- [ ] Complete native-speaker and educator review of the Dari and Pashto draft translations across all units.
 - [ ] Test practice activities, scoring, completion rules, and navigation.
 - [ ] Improve audio playback controls and accessibility feedback.
 - [ ] Add secure learner accounts and server-side progress synchronization.
