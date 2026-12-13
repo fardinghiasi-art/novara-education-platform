@@ -1,26 +1,27 @@
 # NOVARA — Learn Beyond Limits
 
-NOVARA is an emerging independent, multilingual learning initiative designed to make practical, accessible education easier to reach for learners in Afghanistan and around the world.
+NOVARA is an emerging independent, multilingual learning initiative founded by Afghan educator Fardin Ghiasi. It is being developed to make practical, accessible education easier to reach for learners in Afghanistan and internationally.
 
-**First learning pathway:** Foundation English  
-**Interface languages:** English, Dari, and Pashto  
-**Approach:** Mobile-first, low-bandwidth-aware, accessible, and privacy-conscious.
+**The public website is the main destination. GitHub is the technical workspace, not the learner experience.**
 
-> NOVARA is an independent educational initiative. No institutional partnership, accreditation, or endorsement is implied.
+## Start here
 
-## Start learning
+- **[NOVARA — Main Website](https://fardinghiasi-art.github.io/novara-education-platform/)**
+- **[Learning Hub — Start studying](https://fardinghiasi-art.github.io/novara-education-platform/learning-hub.html)**
+- **[Foundation English — 10-unit pilot](https://fardinghiasi-art.github.io/novara-education-platform/foundation-course.html)**
+- **[Founder profile — Fardin Ghiasi](https://fardinghiasi-art.github.io/novara-education-platform/fardin-ghiasi.html)**
+- **[Official links directory](https://fardinghiasi-art.github.io/novara-education-platform/official-links.html)**
+- **[Privacy and data-use notice](https://fardinghiasi-art.github.io/novara-education-platform/privacy.html)**
 
-**[Enter the NOVARA Learning Hub](https://fardinghiasi-art.github.io/novara-education-platform/learning-hub.html)**
+Learners do not need a GitHub account to use the website or study the currently available lessons.
 
-The Learning Hub is the single recommended entry point for learners. Anyone can open it and study without creating an account.
+## Current public learning pilot
 
-## Current learning content
+The Foundation English pilot contains ten guided units:
 
-The Foundation English pilot currently contains 10 units:
-
-1. Alphabet
+1. The English Alphabet
 2. Letter Sounds
-3. Hello
+3. Hello!
 4. My Name
 5. Numbers
 6. In the Classroom
@@ -29,39 +30,44 @@ The Foundation English pilot currently contains 10 units:
 9. My First Conversation
 10. Review & Progress
 
-The course includes practice activities and browser-based progress tracking. At present, progress is stored locally in the learner's browser on that device; it is not synchronized to an online learner account.
+The website offers English, Dari and Pashto interface options. Learners can practise and mark units complete. Course progress and the selected language are stored locally in the learner's browser on that device; there is no learner account or cloud synchronization in the current pilot.
 
-## Language and accessibility status
+## Languages, quality and accessibility
 
-- The website provides English, Dari, and Pashto interface options.
-- Dari and Pashto drafts cover the learning guidance, vocabulary explanations, independent tasks, and quizzes for all 10 units. English model sentences and dialogues remain in English for language practice. Automated coverage and JavaScript syntax checks passed in GitHub Actions; final native-speaker and educator review is still required before describing the translations as fully reviewed.
-- The project is being developed with mobile access, clear navigation, readable content, and lower-bandwidth use in mind.
-- Audio playback depends on browser and device speech support. Audio controls have been improved, but cross-browser behavior still needs review.
+- The public interface offers English, Dari and Pashto options.
+- Dari and Pashto learning guidance and activities are drafts awaiting final native-speaker and educator review.
+- The Foundation English course is an evolving pilot and still requires educator review.
+- Keyboard, focus, assistive-technology, audio and cross-browser checks remain part of release quality work.
+- The website is designed with mobile access and lower-bandwidth conditions in mind; these conditions should continue to be tested on real devices and connections.
 
-## Development status
+## What NOVARA is — and is not
 
-NOVARA is an evolving public learning pilot, not a finished or accredited institution. The live site is an early public version. Features that are not yet verified should be treated as in development.
+NOVARA is an independent emerging educational initiative. It is not presented as an accredited institution, registered school, or established organization. No institutional partnership, endorsement or accreditation is implied.
 
-### Public pilot priorities
+Programme previews marked as planned or in development are not open for enrolment. Do not treat them as currently available services.
 
-- [x] Keep the Learning Hub and Foundation English course open without registration.
-- [x] Provide a public sitemap and robots.txt.
-- [ ] Complete native-speaker and educator review of Dari and Pashto translations.
-- [ ] Complete educator review of the Foundation English course.
-- [ ] Complete keyboard, focus, and assistive-technology review.
-- [ ] Verify public links, mobile behavior, and low-bandwidth operation.
-- [ ] Publish a plain-language privacy notice explaining browser-local progress storage.
-- [ ] Prepare a concise project brief and a responsible educator feedback process.
-- [ ] Verify the site in Google Search Console and improve search presentation.
+## Public identity and social profiles
 
-See the [Public Learning Pilot Release Plan](docs/PUBLIC_LEARNING_PILOT_RELEASE_PLAN.md) for the detailed checklist.
+The website's [official links directory](https://fardinghiasi-art.github.io/novara-education-platform/official-links.html) lists the main project destinations and the founder's public profiles:
 
-### Later, only if needed
+- [LinkedIn](https://www.linkedin.com/in/fardin-ghiasi-49b3073a1)
+- [Facebook](https://www.facebook.com/share/1ENkYnKRdA/)
+- [YouTube](https://youtube.com/@fardin13ghiasi-s1k)
+- [GitHub profile](https://github.com/fardinghiasi-art)
 
-Learner accounts, cloud progress synchronization, and a personal dashboard are not required for the current public pilot. They may be considered later if there is a demonstrated need and a suitable privacy, security, and maintenance plan. The draft account architecture and migration are not part of the live public site.
+These are the founder's profiles. A separate NOVARA organizational account on Instagram, X, TikTok or WhatsApp has not been added because an exact public URL and account ownership have not been confirmed.
 
-## Contributing and feedback
+## Development and feedback
 
-Constructive feedback from learners and educators is welcome. Please use the repository's Issues section to report a problem or suggest an improvement. Avoid submitting personal or sensitive learner information.
+This repository contains the website source, public documentation and development history. Technical contributors may review the code and report issues. Please do not post personal or sensitive learner information in public issues.
+
+The current release priorities are:
+- native-speaker and educator review of translations and course content;
+- accessibility and keyboard review;
+- link, sitemap, mobile and lower-bandwidth verification;
+- privacy and data-use transparency;
+- responsible feedback and an organization-ready project brief.
+
+Learner accounts, cloud progress synchronization, paid hosting and a custom domain are deferred until a demonstrated need and a sustainable privacy and maintenance plan exist.
 
 **NOVARA — Learn Beyond Limits.**
