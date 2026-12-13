@@ -1,0 +1,68 @@
+# NOVARA Public Learning Pilot — Release Plan
+
+**Purpose:** Prepare the existing NOVARA website as a public, open-access learning pilot before considering learner accounts, cloud progress sync, or paid infrastructure.
+
+## Release principle
+
+Anyone should be able to discover NOVARA, open the Learning Hub, and study the available lessons without creating an account. The current pilot is a public learning resource, not a complete school, accredited institution, or organization-backed program.
+
+## Current public assets
+
+- Main website: https://fardinghiasi-art.github.io/novara-education-platform/
+- Learning Hub: https://fardinghiasi-art.github.io/novara-education-platform/learning-hub.html
+- Foundation English Module 01: https://fardinghiasi-art.github.io/novara-education-platform/foundation-course.html
+- The Foundation English pilot has 10 units.
+- Interface options include English, Dari, and Pashto.
+- Practice and progress tracking run in the learner's browser; progress is not synchronized across devices or accounts.
+
+## Release workstream
+
+### 1. Public access and reliability
+- [x] Keep the Learning Hub and course pages accessible without registration.
+- [x] Keep the existing GitHub Pages public entry point.
+- [x] Provide a sitemap and robots.txt.
+- [ ] Check every public navigation link and every sitemap URL against the deployed site.
+- [ ] Confirm mobile layout and operation on a slow connection.
+- [ ] Check keyboard navigation, visible focus, and screen-reader labels.
+
+### 2. Search discoverability
+- [x] Add canonical URLs and basic page descriptions to key pages.
+- [x] Publish a sitemap and reference it from robots.txt.
+- [ ] Add and verify the site in Google Search Console.
+- [ ] Review page titles, descriptions, headings, and social preview metadata.
+- [ ] Create distinct indexable URLs for language-specific pages before claiming that each language has independently optimized search pages. The current language switcher changes interface text on the same page; it does not by itself create separate language URLs.
+
+### 3. Learning quality
+- [x] Publish the 10-unit Foundation English pilot.
+- [ ] Obtain native-speaker review of Dari and Pashto interface and instructional translations.
+- [ ] Obtain educator review of lesson sequence, explanations, examples, and assessment.
+- [ ] Record corrections and version the learning materials.
+- [ ] Confirm speech/audio controls and graceful fallback behavior across supported browsers.
+
+### 4. Privacy and responsible presentation
+- [x] Do not require accounts for the public pilot.
+- [x] Keep learner progress local to the browser.
+- [ ] Publish a plain-language privacy and data-use notice describing local storage and its limits.
+- [ ] Review third-party assets, attribution, and image rights.
+- [ ] Keep planned features clearly labeled as planned or in development.
+- [ ] Do not imply accreditation, institutional partnership, endorsement, or measured learning impact without evidence and written authorization.
+
+### 5. Organization-ready presentation
+- [ ] Prepare a concise project brief describing purpose, audience, current pilot, limitations, and opportunities for review or collaboration.
+- [ ] Prepare an educator feedback route that does not collect sensitive learner information.
+- [ ] Gather documented, consent-based pilot feedback before making impact claims.
+- [ ] Preserve NOVARA's independent identity and clarify ownership and maintenance responsibilities before any transfer or donation.
+
+## Deferred — not required for this public pilot
+
+- Supabase or another hosted database.
+- Learner registration and sign-in.
+- Cross-device progress synchronization.
+- Personal learner dashboards.
+- Paid domain or hosting.
+
+These can be considered later if a demonstrated need, a maintenance plan, and appropriate privacy safeguards justify them.
+
+## Release status
+
+This document is a work plan, not a claim that all checks have passed. The public pilot should be described as an evolving independent educational initiative until the outstanding content, accessibility, privacy, and operational reviews are completed.
