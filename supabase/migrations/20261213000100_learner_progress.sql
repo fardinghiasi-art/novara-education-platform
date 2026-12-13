@@ -134,6 +134,12 @@ create policy "Learners can delete their own unit progress"
   to authenticated
   using ((select auth.uid()) = learner_id);
 
+
+-- Explicit table privileges complement RLS; RLS remains the row-level boundary.
+grant select, insert, update on public.learner_profiles to authenticated;
+grant select, insert, update, delete on public.course_progress to authenticated;
+grant select, insert, update, delete on public.unit_progress to authenticated;
+
 -- No anon policies are created. Anonymous visitors continue learning locally.
 -- Supabase Auth account deletion cascades to the learner's profile and progress.
 -- Validate signup/profile creation, FK behaviour, RLS isolation, and deletion
