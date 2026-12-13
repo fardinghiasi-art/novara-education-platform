@@ -44,9 +44,9 @@ NOVARA is an evolving pilot, not a finished or accredited institution. The live 
 
 ### Priority roadmap
 
-- [ ] Review the 10-unit learning path on mobile devices.
+- [x] Review the 10-unit learning path on mobile devices (user-reported iPhone checks: all 10 units opened and mobile layout/readability were satisfactory).
 - [ ] Complete native-speaker and educator review of the Dari and Pashto draft translations across all units.
-- [ ] Test practice activities, scoring, completion rules, and navigation.
+- [x] Test practice activities, scoring, completion rules, and navigation across all 10 units (user-reported; detailed per-unit score logs were not recorded).
 - [ ] Improve audio playback controls and accessibility feedback.
 - [ ] Add secure learner accounts and server-side progress synchronization.
 - [ ] Complete privacy, security, and deployment checks before wider promotion.
