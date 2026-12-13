@@ -1,0 +1,77 @@
+name: Validate NOVARA learner migration safeguards
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "supabase/migrations/**"
+      - ".github/workflows/validate-learner-migration.yml"
+  pull_request:
+    paths:
+      - "supabase/migrations/**"
+      - ".github/workflows/validate-learner-migration.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  static-safeguards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Check learner migration safeguards
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          import sys
+
+          migrations = sorted(Path("supabase/migrations").glob("*.sql"))
+          if not migrations:
+              sys.exit("No SQL migration files found.")
+
+          sql = "\\n".join(p.read_text(encoding="utf-8") for p in migrations)
+          normalized = re.sub(r"--[^\\n]*|/\\*.*?\\*/", "", sql, flags=re.S).lower()
+          errors = []
+
+          required_tables = ("learner_profiles", "course_progress", "unit_progress")
+          for table in required_tables:
+              if not re.search(rf"create\\s+table\\s+public\\.{table}\\b", normalized):
+                  errors.append(f"Missing required table: {table}")
+              if not re.search(rf"alter\\s+table\\s+public\\.{table}\\s+enable\\s+row\\s+level\\s+security", normalized):
+                  errors.append(f"RLS is not enabled for {table}")
+
+          if normalized.count("auth.uid()") < 10:
+              errors.append("Expected owner-scoped auth.uid() policies are missing or incomplete.")
+
+          for operation in ("select", "insert", "update"):
+              if not re.search(rf"on\\s+public\\.learner_profiles\\s+for\\s+{operation}\\b", normalized):
+                  errors.append(f"Missing learner_profiles {operation} policy.")
+          for table in ("course_progress", "unit_progress"):
+              for operation in ("select", "insert", "update", "delete"):
+                  if not re.search(rf"on\\s+public\\.{table}\\s+for\\s+{operation}\\b", normalized):
+                      errors.append(f"Missing {table} {operation} policy.")
+
+          if re.search(r"grant\\s+[^;]*\\bto\\s+anon\\b", normalized):
+              errors.append("A table privilege is granted to the anon role.")
+          if "service_role" in normalized:
+              errors.append("Do not grant service_role privileges in learner migrations.")
+          if "written_practice" in normalized or "reflection_text" in normalized:
+              errors.append("Written practice/reflection fields must not be added by default.")
+          if not re.search(r"foreign\\s+key\\s*\\(\\s*course_progress_id\\s*,\\s*learner_id\\s*\\)", normalized):
+              errors.append("Missing composite owner/course foreign key on unit progress.")
+          if not re.search(r"score\\s*<=\\s*question_count", normalized):
+              errors.append("Missing score/question-count integrity constraint.")
+          if not re.search(r"set\\s+search_path\\s*=\\s*''", normalized):
+              errors.append("Trigger function must pin an empty search_path.")
+
+          if errors:
+              print("Learner migration static safeguard checks failed:")
+              for error in errors:
+                  print(f"- {error}")
+              sys.exit(1)
+
+          print(f"Static safeguard checks passed across {len(migrations)} migration file(s).")
+          print("Note: this is not a substitute for applying migrations and testing RLS with separate authenticated accounts.")
+          PY
