@@ -136,3 +136,6 @@ html[dir="rtl"] .course-seal{right:auto;left:11%}
 html[dir="rtl"] .profile-portrait{margin-left:0;margin-right:auto;padding-left:0;padding-right:14px}
 html[dir="rtl"] .profile-portrait:before{left:auto;right:0}
 @media(max-width:760px){html[dir="rtl"] .course-seal{left:auto;right:auto}}
+
+/* Respect learners' reduced-motion accessibility preference */
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
