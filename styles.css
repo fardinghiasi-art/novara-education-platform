@@ -96,3 +96,43 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid #9a8
 @media(max-width:760px){.hero{gap:8px}.hero-art{height:260px;margin-top:10px}.hero-art .circle{width:225px;height:225px}.hero-art .book{width:205px;height:126px}.hero-art .art-note{font-size:7px;letter-spacing:.16em}.hero-foot{bottom:13px}}
 @media(max-width:390px){.hero-art{height:235px}.hero-art .circle{width:205px;height:205px}.hero-art .book{width:185px;height:115px}.hero h1{font-size:42px}}
 html[dir="rtl"] .hero-art .art-note{direction:ltr}
+
+
+/* NOVARA Foundation English editorial cover system */
+.course-cover-art{position:relative;min-height:250px;max-width:370px;margin:0 0 28px;padding:28px 30px;background:linear-gradient(145deg,#172744 0%,#101a2e 68%,#243b4a 100%);color:#f7f2e8;border:1px solid #b99a65;box-shadow:10px 10px 0 #d8cfbd;display:flex;flex-direction:column;overflow:hidden}
+.course-cover-art:before,.course-cover-art:after{content:"";position:absolute;border:1px solid rgba(197,164,106,.45);border-radius:50%;width:190px;height:190px;right:-65px;top:35px}
+.course-cover-art:after{width:145px;height:145px;right:-42px;top:58px;border-style:dashed;opacity:.7}
+.cover-kicker,.cover-footer{font-size:8px;letter-spacing:.2em;color:#d7c49d}
+.cover-rule{height:1px;width:48px;background:#c5a46a;margin:22px 0 15px}
+.course-cover-art strong{font:36px/1.02 Georgia,serif;letter-spacing:.015em;position:relative;z-index:1}
+.cover-subtitle{font:italic 15px Georgia;color:#d7c49d;margin-top:10px}
+.cover-seal{position:absolute;right:34px;bottom:42px;width:44px;height:44px;border:1px solid #c5a46a;border-radius:50%;display:grid;place-items:center;color:#e2d2b2;font:25px Georgia}
+.cover-footer{margin-top:auto;padding-top:24px}
+.path-card{align-items:center}
+.course-intro{position:relative;overflow:hidden;padding-right:clamp(28px,12%,160px)}
+.course-intro:after{content:"";position:absolute;right:7%;top:-105px;width:330px;height:330px;border:1px solid rgba(197,164,106,.28);border-radius:50%;box-shadow:0 0 0 18px rgba(197,164,106,.035),0 0 0 38px rgba(197,164,106,.025);pointer-events:none}
+.course-seal{position:absolute;right:11%;top:50%;transform:translateY(-50%);width:84px;height:84px;border:1px solid #c5a46a;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#d9c49a;z-index:1}
+.course-seal span{font:31px Georgia;line-height:1}
+.course-seal small{font:6px/1.35 Arial,sans-serif;letter-spacing:.13em;text-align:center;color:#d9c49a}
+.bio-hero{position:relative}
+.profile-portrait{position:relative;max-width:430px;margin-left:auto;padding:0 0 14px 14px}
+.profile-portrait:before{content:"";position:absolute;left:0;top:14px;bottom:0;width:calc(100% - 14px);border:1px solid #c5a46a;pointer-events:none}
+.profile-portrait img{position:relative;z-index:1;width:100%;height:390px;object-fit:cover;object-position:center 25%;display:block;box-shadow:none}
+.profile-caption{position:relative;z-index:2;display:block;background:var(--navy);color:#e1c99f;padding:11px 14px;margin-top:-1px;font-size:8px;letter-spacing:.16em;text-align:center}
+.bio-hero>div:first-child{position:relative;z-index:1}
+@media(max-width:760px){
+ .course-cover-art{max-width:100%;min-height:225px;margin-bottom:24px}
+ .course-intro{padding-right:8%;padding-bottom:35px}
+ .course-intro:after{right:-180px;top:-160px}
+ .course-seal{position:relative;right:auto;top:auto;transform:none;width:64px;height:64px;margin-bottom:18px;flex-direction:row;gap:8px}
+ .course-seal span{font-size:25px}
+ .course-seal small{font-size:5px}
+ .profile-portrait{max-width:420px;margin:0 auto;padding-left:10px}
+ .profile-portrait img{height:330px}
+}
+html[dir="rtl"] .course-cover-art{text-align:right}
+html[dir="rtl"] .cover-seal{right:auto;left:34px}
+html[dir="rtl"] .course-seal{right:auto;left:11%}
+html[dir="rtl"] .profile-portrait{margin-left:0;margin-right:auto;padding-left:0;padding-right:14px}
+html[dir="rtl"] .profile-portrait:before{left:auto;right:0}
+@media(max-width:760px){html[dir="rtl"] .course-seal{left:auto;right:auto}}
