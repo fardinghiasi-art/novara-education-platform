@@ -11,6 +11,7 @@ NOVARA is an emerging independent, multilingual learning initiative founded by A
 - **[Foundation English — 10-unit pilot](https://fardinghiasi-art.github.io/novara-education-platform/foundation-course.html)**
 - **[Founder profile — Fardin Ghiasi](https://fardinghiasi-art.github.io/novara-education-platform/fardin-ghiasi.html)**
 - **[Official links directory](https://fardinghiasi-art.github.io/novara-education-platform/official-links.html)**
+- **[NOVARA Project Brief](https://fardinghiasi-art.github.io/novara-education-platform/project-brief.html)**
 - **[Privacy and data-use notice](https://fardinghiasi-art.github.io/novara-education-platform/privacy.html)**
 
 Learners do not need a GitHub account to use the website or study the currently available lessons.
