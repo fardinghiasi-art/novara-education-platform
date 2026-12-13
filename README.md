@@ -47,7 +47,7 @@ NOVARA is an evolving pilot, not a finished or accredited institution. The live 
 - [x] Review the 10-unit learning path on mobile devices (user-reported iPhone checks: all 10 units opened and mobile layout/readability were satisfactory).
 - [ ] Complete native-speaker and educator review of the Dari and Pashto draft translations across all units.
 - [x] Test practice activities, scoring, completion rules, and navigation across all 10 units (user-reported; detailed per-unit score logs were not recorded).
-- [ ] Improve audio playback controls and accessibility feedback.
+- [x] Test audio playback on an iPhone (user-reported); playback status, pause/resume/error feedback, and English voice selection have been improved in the course code. [ ] Complete keyboard/focus and assistive-technology review.
 - [ ] Add secure learner accounts and server-side progress synchronization.
 - [ ] Complete privacy, security, and deployment checks before wider promotion.
 - [ ] Prepare educator/content-editor workflows and the next course pathway.
