@@ -34,7 +34,7 @@ The course includes practice activities and browser-based progress tracking. At 
 ## Language and accessibility status
 
 - The website provides English, Dari, and Pashto interface options.
-- Translation and review of the complete Foundation English learning content is still in progress. Some early units have translated guidance; the full course should not yet be described as fully translated.
+- Dari and Pashto drafts now cover the learning guidance, vocabulary explanations, independent tasks, and quizzes for all 10 units. English model sentences and dialogues remain in English for language practice. Final native-speaker and educator review is still required before describing the translations as fully reviewed.
 - The project is being developed with mobile access, clear navigation, readable content, and lower-bandwidth use in mind.
 - Audio playback depends on browser and device speech support.
 
