@@ -165,8 +165,23 @@
     picker.value=lang;
   }
 
-  const savedLanguage = localStorage.getItem("novara-language");
-  if (savedLanguage && translations[savedLanguage]) picker.value = savedLanguage;
-  picker.addEventListener("change", () => { localStorage.setItem("novara-language", picker.value); applyLanguage(picker.value); });
+  function readSavedLanguage() {
+    try {
+      const language = localStorage.getItem("novara-language");
+      return translations[language] ? language : "en";
+    } catch (error) {
+      return "en";
+    }
+  }
+  function saveLanguagePreference(language) {
+    try {
+      localStorage.setItem("novara-language", language);
+    } catch (error) {
+      // The page remains usable; the language choice simply will not persist.
+    }
+  }
+  const savedLanguage = readSavedLanguage();
+  if (translations[savedLanguage]) picker.value = savedLanguage;
+  picker.addEventListener("change", () => { saveLanguagePreference(picker.value); applyLanguage(picker.value); });
   applyLanguage(picker.value || "en");
 })();
