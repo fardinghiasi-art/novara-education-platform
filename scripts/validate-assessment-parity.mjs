@@ -5,9 +5,9 @@ const source = readFileSync("foundation-course.html", "utf8");
 
 function extractLiteral(marker, open, close) {
   const markerIndex = source.indexOf(marker);
-  if (markerIndex < 0) throw new Error(\`Could not locate \${marker}\`);
+  if (markerIndex < 0) throw new Error("Could not locate " + marker);
   const start = source.indexOf(open, markerIndex + marker.length);
-  if (start < 0) throw new Error(\`Could not locate literal after \${marker}\`);
+  if (start < 0) throw new Error("Could not locate literal after " + marker);
 
   let depth = 0;
   let quote = null;
@@ -18,12 +18,12 @@ function extractLiteral(marker, open, close) {
 
     if (quote !== null) {
       if (escaped) escaped = false;
-      else if (character === "\\\\") escaped = true;
+      else if (character === "\\") escaped = true;
       else if (character === quote) quote = null;
       continue;
     }
 
-    if (character === '"' || character === "'" || character === "\`") {
+    if (character === '"' || character === "'" || character === String.fromCharCode(96)) {
       quote = character;
       continue;
     }
@@ -35,26 +35,28 @@ function extractLiteral(marker, open, close) {
     }
   }
 
-  throw new Error(\`Unclosed literal after \${marker}\`);
+  throw new Error("Unclosed literal after " + marker);
 }
 
 const unitsSource = extractLiteral("const units", "[", "]");
 const uiTranslationsSource = extractLiteral("const courseTranslations", "{", "}");
 const lessonTranslationsSource = extractLiteral("const courseLessonTranslations", "{", "}");
 
-const data = vm.runInNewContext(
-  \`({ units: \${unitsSource}, courseTranslations: \${uiTranslationsSource}, courseLessonTranslations: \${lessonTranslationsSource} })\`,
-  Object.create(null)
-);
+const expression =
+  "({ units: " + unitsSource +
+  ", courseTranslations: " + uiTranslationsSource +
+  ", courseLessonTranslations: " + lessonTranslationsSource + " })";
+
+const data = vm.runInNewContext(expression, Object.create(null));
 
 if (!Array.isArray(data.units) || data.units.length !== 10) {
-  throw new Error(\`Expected 10 English units; found \${data.units?.length ?? "none"}\`);
+  throw new Error("Expected 10 English units; found " + (data.units?.length ?? "none"));
 }
 
 for (const language of ["fa", "ps"]) {
   for (let index = 0; index < data.units.length; index += 1) {
     const unitNumber = index + 1;
-    const key = \`u\${unitNumber}\`;
+    const key = "u" + unitNumber;
     // Match the course renderer: complete lesson translations take precedence,
     // with the older UI translation object retained as a fallback.
     const localized =
@@ -62,13 +64,14 @@ for (const language of ["fa", "ps"]) {
       data.courseTranslations?.[language]?.[key];
 
     if (!localized || !Array.isArray(localized.tasks)) {
-      throw new Error(\`Missing \${language} assessment for Unit \${unitNumber}\`);
+      throw new Error("Missing " + language + " assessment for Unit " + unitNumber);
     }
 
     const expected = data.units[index].tasks?.length ?? 0;
     if (localized.tasks.length !== expected) {
       throw new Error(
-        \`Assessment mismatch in \${language} Unit \${unitNumber}: expected \${expected} questions, found \${localized.tasks.length}\`
+        "Assessment mismatch in " + language + " Unit " + unitNumber +
+        ": expected " + expected + " questions, found " + localized.tasks.length
       );
     }
 
@@ -81,7 +84,8 @@ for (const language of ["fa", "ps"]) {
         task[2] >= task[1].length
       ) {
         throw new Error(
-          \`Invalid answer structure in \${language} Unit \${unitNumber}, question \${questionIndex + 1}\`
+          "Invalid answer structure in " + language + " Unit " + unitNumber +
+          ", question " + (questionIndex + 1)
         );
       }
     });
