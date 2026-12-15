@@ -36,7 +36,7 @@ Do not invent URLs or link to similarly named accounts. Add a platform only afte
 ## Image and privacy notes
 
 - Founder page uses the existing colour portrait at `assets/founder-portrait.jpg`.
-- The founder page currently displays only the founder portrait. The former learning-event image is not displayed while consent and suitability remain unverified. The asset file remains in the repository and should not be reintroduced without review.
+- The founder page currently displays only the founder portrait. The former learning-event photo was removed from the public repository because consent and suitability were not established. An unused office image was also removed; no learner-group image is displayed.
 - The portrait remains in natural colour.
 - Public founder contact uses the professional email address; personal mobile number is not published.
 - Do not add private contact information or unapproved institutional logos.
