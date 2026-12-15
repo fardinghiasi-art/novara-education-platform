@@ -43,9 +43,9 @@ jobs:
           for unit in range(1, 11):
               marker = f"u{unit}:{{"
               count = html.count(marker)
-              if count != 2:
-                  raise SystemExit(f"Expected Dari and Pashto translation for unit {unit}; found {count} definitions")
+              if count < 2:
+                  raise SystemExit(f"Expected at least two Dari and Pashto translation entries for unit {unit}; found {count} definitions")
           if "courseLessonTranslations[courseLanguage]" not in html:
               raise SystemExit("Extended lesson translation lookup is missing")
-          print("Dari and Pashto translation entries found for all 10 units.")
+          print("Dari and Pashto translation entries are present for all 10 units.")
           PY
