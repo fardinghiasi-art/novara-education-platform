@@ -17,6 +17,9 @@ on:
     paths:
       - "script.js"
       - "index.html"
+      - "learning-hub.html"
+      - "foundation-course.html"
+      - "scripts/validate-storage-fallback.mjs"
       - "fardin-ghiasi.html"
       - "official-links.html"
       - "styles.css"
@@ -37,7 +40,9 @@ jobs:
           node-version: "22"
       - name: Validate homepage JavaScript syntax
         run: node --check script.js
-      - name: Validate browser-storage fallback handling\n        run: node scripts/validate-storage-fallback.mjs\n      - name: Check multilingual founder rendering
+      - name: Validate browser-storage fallback handling
+        run: node scripts/validate-storage-fallback.mjs
+      - name: Check multilingual founder rendering
         run: |
           python3 - <<'PY'
           from pathlib import Path
