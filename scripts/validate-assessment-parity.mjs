@@ -79,21 +79,37 @@ for (const language of ["fa", "ps"]) {
       );
     }
 
+    const passMark = data.units[index].passMark ?? Math.ceil(expected * 2 / 3);
+    if (!Number.isInteger(passMark) || passMark < 1 || passMark > expected) {
+      throw new Error("Invalid pass mark in English Unit " + unitNumber);
+    }
+
     localized.tasks.forEach((task, questionIndex) => {
-      if (
-        !Array.isArray(task) ||
-        !Array.isArray(task[1]) ||
-        !Number.isInteger(task[2]) ||
-        task[2] < 0 ||
-        task[2] >= task[1].length
-      ) {
+      const englishTask = data.units[index].tasks[questionIndex];
+      const validQuestion =
+        Array.isArray(task) &&
+        typeof task[0] === "string" &&
+        task[0].trim().length > 0;
+      const validOptions =
+        Array.isArray(task?.[1]) &&
+        Array.isArray(englishTask?.[1]) &&
+        task[1].length === englishTask[1].length &&
+        task[1].length >= 2 &&
+        task[1].every(option => typeof option === "string" && option.trim().length > 0);
+      const validAnswer =
+        Number.isInteger(task?.[2]) &&
+        task[2] >= 0 &&
+        Array.isArray(task?.[1]) &&
+        task[2] < task[1].length;
+
+      if (!validQuestion || !validOptions || !validAnswer) {
         throw new Error(
-          "Invalid answer structure in " + language + " Unit " + unitNumber +
-          ", question " + (questionIndex + 1)
+          "Invalid translated question/options/answer structure in " + language +
+          " Unit " + unitNumber + ", question " + (questionIndex + 1)
         );
       }
     });
   }
 }
 
-console.log("English, Dari and Pashto assessment counts and answer keys match across all ten units.");
+console.log("English, Dari and Pashto assessment counts, option structures and answer-key bounds are valid across all ten units.");

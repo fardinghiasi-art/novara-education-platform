@@ -10,6 +10,7 @@ on:
   pull_request:
     paths:
       - "foundation-course.html"
+      - "scripts/validate-assessment-parity.mjs"
       - ".github/workflows/validate-foundation-course.yml"
 
 jobs:
@@ -50,5 +51,5 @@ jobs:
               raise SystemExit("Extended lesson translation lookup is missing")
           print("Dari and Pashto translation entries are present for all 10 units.")
           PY
-      - name: Validate translated assessment parity
+      - name: Validate translated assessment structure and answer-key bounds
         run: node scripts/validate-assessment-parity.mjs
