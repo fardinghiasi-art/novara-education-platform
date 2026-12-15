@@ -31,7 +31,7 @@ The Foundation English pilot contains ten guided units:
 9. My First Conversation
 10. Review & Progress
 
-The website offers English, Dari and Pashto interface options. Learners can practise and mark units complete. Course progress and the selected language are stored locally in the learner's browser on that device; there is no learner account or cloud synchronization in the current pilot.
+The website offers English, Dari and Pashto interface options. Learners can practise and mark units complete. Course progress, the selected language and written practice are stored locally in the learner's browser on that device; written practice is not sent to NOVARA. There is no learner account or cloud synchronization in the current pilot. The third-party feedback form is paused pending privacy review.
 
 ## Languages, quality and accessibility
 
@@ -60,7 +60,7 @@ These are the founder's profiles. A separate NOVARA organizational account on In
 
 ## Development and feedback
 
-This repository contains the website source, public documentation and development history. Technical contributors may review the code and report issues. Please do not post personal or sensitive learner information in public issues.
+This repository contains the website source, public documentation and development history. Technical contributors may review the code and report issues. The third-party feedback form is paused pending privacy review; please do not post personal or sensitive learner information in public issues.
 
 The current release priorities are:
 - native-speaker and educator review of translations and course content;

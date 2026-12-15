@@ -21,7 +21,8 @@ Anyone should be able to discover NOVARA, open the Learning Hub, and study the a
 - [x] Keep the Learning Hub and course pages accessible without registration.
 - [x] Keep the existing GitHub Pages public entry point.
 - [x] Provide a sitemap and robots.txt.
-- [ ] Check every public navigation link and every sitemap URL against the deployed site.
+- [x] Run a source-level audit of internal page links, skip links, main landmarks, image alt text and external-link safety attributes.
+- [ ] Verify every sitemap URL and page directly against the deployed site; the GitHub Pages build succeeds, but independent live-page inspection is still outstanding.
 - [ ] Confirm mobile layout and operation on a slow connection.
 - [ ] Check keyboard navigation, visible focus, and screen-reader labels.
 
@@ -42,7 +43,8 @@ Anyone should be able to discover NOVARA, open the Learning Hub, and study the a
 ### 4. Privacy and responsible presentation
 - [x] Do not require accounts for the public pilot.
 - [x] Keep learner progress local to the browser.
-- [ ] Publish a plain-language privacy and data-use notice describing local storage and its limits.
+- [x] Publish a plain-language privacy and data-use notice describing local storage and its limits.
+- [x] Pause the third-party feedback form pending privacy review; no external feedback form is active in the current pilot.
 - [ ] Review third-party assets, attribution, and image rights.
 - [ ] Keep planned features clearly labeled as planned or in development.
 - [ ] Do not imply accreditation, institutional partnership, endorsement, or measured learning impact without evidence and written authorization.
@@ -69,7 +71,7 @@ These can be considered later if a demonstrated need, a maintenance plan, and ap
 - [x] Connect the public links directory and privacy notice from the main website footer.
 - [x] Add the new public pages to the sitemap.
 - [x] Update the repository README so the public website and learner entry point are clearly distinguished from the technical repository.
-- [ ] Verify the newly committed pages on the deployed GitHub Pages site after deployment completes.
+- [ ] Visually verify the latest pages on a real browser and mobile device; Pages deployment jobs have succeeded, but independent live-page inspection is still outstanding.
 
 ## Release status
 
