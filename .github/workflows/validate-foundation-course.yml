@@ -8,10 +8,6 @@ on:
       - "scripts/validate-assessment-parity.mjs"
       - ".github/workflows/validate-foundation-course.yml"
   pull_request:
-    paths:
-      - "foundation-course.html"
-      - "scripts/validate-assessment-parity.mjs"
-      - ".github/workflows/validate-foundation-course.yml"
 
 jobs:
   validate:
