@@ -1,6 +1,6 @@
 # NOVARA learner progress sync — readiness and migration plan
 
-**Status:** Discovery complete; implementation is not yet authorized or safe to deploy.
+**Status:** Product decision approved; implementation remains gated on Supabase discovery, privacy controls and recovery testing.
 **Baseline:** `main` at `d8ad6098d316df0beb340d3cd88faddb4fbb2cdb` (15 December 2026).
 
 ## Verified current state
@@ -11,14 +11,21 @@
 - The public site does not currently require learner registration or sign-in.
 - Written practice is explicitly described as local-only and not sent to NOVARA.
 - The public privacy notice says no learner account or cross-device synchronization is provided.
-- The README explicitly defers accounts and cloud synchronization until a demonstrated need and a sustainable privacy and maintenance plan exist.
 - Supabase dashboard information supplied by the project owner reports healthy Database, Storage and Realtime services, but no migrations, no backup, no GitHub repository connection, and an unknown compute size. The actual table inventory has not yet been verified.
 
-## Important decision
+## Approved product decision
 
-Do not turn on mandatory learner accounts or upload existing learner data yet. The current public privacy notice and product behaviour promise local-only storage. Changing that behaviour requires an explicit product decision, a revised learner-facing privacy notice, a clear opt-in flow, a deletion process, and a tested recovery plan.
+NOVARA will use **optional learner accounts**:
 
-Keep the current account-free learning path working. If synchronization is later introduced, make it optional and explain exactly what is synchronized before the learner opts in.
+- Everyone can open and study the public lessons without registering or signing in.
+- A learner may choose to create an account to synchronize course progress across devices.
+- Account creation must never be a condition for accessing the public Foundation English course.
+- Existing browser-local progress remains available as a fallback. No existing local learner data will be uploaded automatically.
+- Before the learner opts in, the interface must explain in plain language exactly which progress fields are synchronized.
+- Written practice and free-text answers will remain on the learner's device in the first release; they will not be synchronized.
+- The authentication method must be selected only after checking reliable access for learners, including those with limited connectivity or email access.
+
+This is a product decision, not authorization to connect the live database or collect learner information immediately.
 
 ## Proposed minimal data model (for review only)
 
@@ -37,7 +44,7 @@ Keep the current account-free learning path working. If synchronization is later
 ## Required safeguards before any production connection
 
 - Verify the actual Supabase table inventory; do not assume the database is empty and do not create duplicate tables.
-- Decide whether accounts are optional and how learners without reliable email access can continue learning.
+- Confirm the optional-account decision and test the learner journey without an account.
 - Prepare version-controlled SQL migrations in this repository before changing the live database.
 - Enable and test Row Level Security so each authenticated learner can read and write only their own progress.
 - Keep service-role secrets server-side only; never put them in public HTML, client JavaScript, commits, issues, or chat.
@@ -50,8 +57,8 @@ Keep the current account-free learning path working. If synchronization is later
 
 ## Recommended implementation sequence
 
-1. Complete a read-only inventory of current tables, policies, migrations and project settings.
-2. Review the account/consent decision and learner-access constraints.
+1. Complete a read-only inventory of current tables, policies, migrations, backups and project settings.
+2. Select and test an authentication method suitable for the learners' access constraints.
 3. Add reviewed SQL migrations and RLS policies on a separate branch.
 4. Build optional authentication and progress sync behind an off-by-default feature flag.
 5. Test ownership isolation, offline behaviour, duplicate submissions, data export/deletion and recovery.
