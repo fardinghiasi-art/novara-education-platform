@@ -145,7 +145,5 @@ html[dir="rtl"] .profile-portrait:before{left:auto;right:0}
 :where(button,select,input,textarea):disabled{cursor:not-allowed}
 
 
-/* Visible keyboard focus across the public site */
-a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid #9a773d;outline-offset:3px;border-radius:2px}
-.skip-link:focus-visible{outline:3px solid #fff;outline-offset:3px}
+/* Respect reduced-motion preferences */
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
