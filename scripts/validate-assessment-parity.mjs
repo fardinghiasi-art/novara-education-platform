@@ -53,6 +53,10 @@ if (!Array.isArray(data.units) || data.units.length !== 10) {
   throw new Error("Expected 10 English units; found " + (data.units?.length ?? "none"));
 }
 
+if (data.units[9].tasks?.length !== 10 || data.units[9].passMark !== 7) {
+  throw new Error("Unit 10 must contain ten review questions with a seven-answer pass mark.");
+}
+
 for (const language of ["fa", "ps"]) {
   for (let index = 0; index < data.units.length; index += 1) {
     const unitNumber = index + 1;
