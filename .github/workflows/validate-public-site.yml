@@ -13,6 +13,10 @@ on:
   pull_request:
     paths:
       - "script.js"
+      - "index.html"
+      - "fardin-ghiasi.html"
+      - "official-links.html"
+      - "styles.css"
       - ".github/workflows/validate-public-site.yml"
 
 permissions:
