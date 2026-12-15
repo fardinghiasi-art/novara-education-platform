@@ -37,7 +37,7 @@ The website provides English, Dari and Pashto interface options. Learners can wo
 
 ## 4. Current limitations and quality status
 
-NOVARA is an evolving public pilot, not a finished or accredited institution. Learner progress and language preference are stored locally in the learner's browser on that device; there is no online learner account or cross-device synchronization. Dari and Pashto content requires final native-speaker and educator review. The course also requires subject-matter educator review, and accessibility, assistive-technology, audio, mobile and low-bandwidth checks remain ongoing.
+NOVARA is an evolving public pilot, not a finished or accredited institution. Learner progress, language preference and written practice are stored locally in the learner's browser on that device; written practice is not sent to NOVARA. There is no online learner account or cross-device synchronization. The third-party feedback form is paused pending privacy review. Dari and Pashto content requires final native-speaker and educator review. The course also requires subject-matter educator review, and accessibility, assistive-technology, audio, mobile and low-bandwidth checks remain ongoing.
 
 The proposed English Speaking & Communication pathway is a curriculum preview and is not open for enrolment. Other future programme areas are planned, not currently available services.
 
@@ -71,4 +71,4 @@ The visitor-facing directory is available at https://fardinghiasi-art.github.io/
 ---
 
 **NOVARA — Learn Beyond Limits**  
-An emerging independent initiative. This brief describes the current public pilot and development direction as of 13 December 2026; it is not a claim of accreditation, formal registration, institutional partnership or independently measured impact.
+An emerging independent initiative. This brief describes the current public pilot and development direction as of 15 December 2026; it is not a claim of accreditation, formal registration, institutional partnership or independently measured impact.
