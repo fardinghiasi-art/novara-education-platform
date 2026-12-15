@@ -38,7 +38,8 @@
       founderEyebrow: "05 — LEADERSHIP",
       founderTitle: "Built with purpose.<br><em>Led by a love of learning.</em>",
       founderRole: "Educator · Educational Development Advocate · Founder of NOVARA",
-      founderText: "NOVARA was founded with the aim of creating accessible, thoughtful and high-quality educational experiences. The platform brings together a long-term vision for language learning, communication development and original educational publishing.",
+      founderParagraphs: ["Fardin Ghiasi is an Afghan English-language educator and educational content developer whose work centres on language learning, communication and practical educational resources. His professional experience has included classroom teaching, learning-material development and supporting students in building confidence through communication and participation.", "He founded NOVARA as an independent, emerging educational initiative with an international outlook and a commitment to accessible learning. The project is being developed in stages, beginning with practical English learning and multilingual access in English, Dari and Pashto."],
+      founderPrinciple: "“My ambition is to continue learning, contribute to my country, and help create educational opportunities for those who have been left behind.”",
       contactEyebrow: "06 — START A CONVERSATION",
       contactTitle: "Let's make room for <em>what's next.</em>",
       contactText: "Interested in learning with NOVARA, exploring a collaboration or sharing an educational idea? We welcome thoughtful enquiries and future partnerships.",
@@ -77,7 +78,8 @@
       founderEyebrow: "۰۵ — رهبری",
       founderTitle: "با هدفی روشن ساخته شده؛<br><em>با عشق به یادگیری رهبری می‌شود.</em>",
       founderRole: "آموزگار · مدافع توسعه آموزش · بنیان‌گذار نووارا",
-      founderText: "نووارا با هدف ایجاد تجربه‌های آموزشی باکیفیت، سنجیده و دسترس‌پذیر بنیان‌گذاری شده است. این پلتفرم چشم‌اندازی درازمدت برای آموزش زبان، توسعه مهارت‌های ارتباطی و نشر آثار آموزشی اصیل را دنبال می‌کند.",
+      founderParagraphs: ["فردین غیاثی آموزگار زبان انگلیسی و توسعه‌دهنده محتوای آموزشی از افغانستان است. محور کار او آموزش زبان، ارتباطات و تهیه منابع آموزشی کاربردی است. تجربه حرفه‌ای او شامل تدریس در صنف، تهیه مواد آموزشی و حمایت از شاگردان برای تقویت اعتمادبه‌نفس از راه ارتباط و مشارکت بوده است.", "او نووارا را به‌عنوان یک ابتکار آموزشی مستقل و نوظهور با دیدگاه بین‌المللی و تعهد به آموزش دسترس‌پذیر بنیان‌گذاری کرد. این پروژه به‌گونه مرحله‌ای توسعه می‌یابد و با آموزش عملی انگلیسی و دسترسی چندزبانه به انگلیسی، دری و پشتو آغاز شده است."],
+      founderPrinciple: "«هدف من ادامه یادگیری، خدمت به کشورم و کمک به ایجاد فرصت‌های آموزشی برای کسانی است که از آن محروم مانده‌اند.»",
       contactEyebrow: "۰۶ — آغاز گفتگو",
       contactTitle: "برای آنچه در پیش است، <em>جایی باز کنیم.</em>",
       contactText: "می‌خواهید با نووارا یاد بگیرید، درباره همکاری گفتگو کنید یا ایده‌ای آموزشی شریک سازید؟ از پیام‌ها و پیشنهادهای سازنده شما استقبال می‌کنیم.",
@@ -116,7 +118,8 @@
       founderEyebrow: "۰۵ — مشري",
       founderTitle: "د روښانه موخې لپاره جوړ شوی؛<br><em>د زده کړې مینه یې لارښود ده.</em>",
       founderRole: "ښوونکی · د ښوونې او روزنې د پراختیا ملاتړی · د نووارا بنسټګر",
-      founderText: "نووارا د لاسرسي وړ، سنجول شوو او لوړکیفیته ښوونیزو تجربو د رامنځته کولو په موخه بنسټ اېښودل شوی. دا پلاتفورم د ژبې زده کړې، د اړیکو د مهارتونو پراختیا او د اصلي ښوونیزو خپرونو اوږدمهاله لیدلوری سره یوځای کوي.",
+      founderParagraphs: ["فردین غیاثي د افغانستان د انګلیسي ژبې ښوونکی او د ښوونیزو مطالبو جوړوونکی دی. د هغه کار د ژبې زده‌کړې، اړیکو او عملي ښوونیزو سرچینو پر جوړولو متمرکز دی. د هغه مسلکي تجربه په ټولګي کې تدریس، د زده‌کړیزو موادو چمتو کول او د اړیکو او ګډون له لارې د زده‌کوونکو د باور پیاوړتیا رانغاړي.", "هغه نووارا د یوه خپلواک او نوښتګر ښوونیز نوښت په توګه، د نړیوال لید او د لاسرسي وړ زده‌کړې د ژمنې پر بنسټ رامنځته کړ. پروژه په پړاوونو کې پراختیا مومي او د انګلیسي عملي زده‌کړې او په انګلیسي، دري او پښتو ژبو د لاسرسي څخه پیلېږي."],
+      founderPrinciple: "«زما موخه دا ده چې زده‌کړې ته دوام ورکړم، خپل هېواد ته ونډه ورکړم او هغو کسانو ته د زده‌کړې فرصتونه رامنځته کولو کې مرسته وکړم چې له دې فرصتونو بې‌برخې پاتې شوي دي.»",
       contactEyebrow: "۰۶ — خبرې پیل کړئ",
       contactTitle: "د راتلونکي لپاره <em>ځای جوړ کړو.</em>",
       contactText: "غواړئ له نووارا سره زده کړه وکړئ، د همکارۍ په اړه خبرې وکړئ یا ښوونیزه نظریه شریکه کړئ؟ ستاسو له رغنده پیغامونو او راتلونکو همکاریو هرکلی کوو.",
@@ -152,7 +155,10 @@
     put("#programs>small",t.programsEyebrow); put("#programs>h2",t.programsTitle,true); put(".section-intro",t.programsIntro);
     document.querySelectorAll(".grid article").forEach((card,i)=>{const d=t.cards[i];if(!d)return;const label=card.querySelector("label"),h=card.querySelector("h3"),p=card.querySelector("p"),s=card.querySelector(".status");if(label)label.textContent=d[0];if(h)h.textContent=d[1];if(p)p.textContent=d[2];if(s)s.textContent=d[3];});
     put("#library>div>small",t.libraryEyebrow);put("#library h2",t.libraryTitle,true);put("#library p",t.libraryText);put(".publication-note",t.publicationNote);put(".bookcover small",t.bookSub);put(".bookcover i",t.bookStatus);
-    put("#founder>small",t.founderEyebrow);put("#founder h2",t.founderTitle,true);put(".founder .role",t.founderRole);put(".founder .founder-copy p:not(.role)",t.founderText);
+    put("#founder>small",t.founderEyebrow);put("#founder h2",t.founderTitle,true);put(".founder .role",t.founderRole);
+    const founderParagraphs=document.querySelectorAll(".founder .founder-copy p:not(.role):not(.founder-principle)");
+    (t.founderParagraphs||[]).forEach((value,i)=>{if(founderParagraphs[i])founderParagraphs[i].textContent=value;});
+    put(".founder .founder-principle",t.founderPrinciple);
     put("#contact>small",t.contactEyebrow);put("#contact h2",t.contactTitle,true);put("#contact .split>div p:first-child",t.contactText);put(".contact-note",t.contactNote);
     const footerSpan=document.querySelector("footer>span");if(footerSpan){footerSpan.textContent="© "+new Date().getFullYear()+" "+t.footerRights;}
     const back=document.querySelector("footer>a:last-child");if(back)back.textContent=t.backTop;
