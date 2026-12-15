@@ -31,6 +31,8 @@ The Foundation English pilot contains ten guided units:
 9. My First Conversation
 10. Review & Progress
 
+Unit 10 is a ten-question final review with a 7/10 pass threshold. Automated checks validate question counts, option structure and answer-key bounds across English, Dari and Pashto; they do not replace human review.
+
 The website offers English, Dari and Pashto interface options. Learners can practise and mark units complete. Course progress, the selected language and written practice are stored locally in the learner's browser on that device; written practice is not sent to NOVARA. There is no learner account or cloud synchronization in the current pilot. The third-party feedback form is paused pending privacy review.
 
 ## Languages, quality and accessibility
@@ -38,6 +40,7 @@ The website offers English, Dari and Pashto interface options. Learners can prac
 - The public interface offers English, Dari and Pashto options.
 - Dari and Pashto learning guidance and activities are drafts awaiting final native-speaker and educator review.
 - The Foundation English course is an evolving pilot and still requires educator review.
+- The Listen controls use browser-provided speech synthesis, not recorded native-speaker audio; voice availability and pronunciation vary by device.
 - Keyboard, focus, assistive-technology, audio and cross-browser checks remain part of release quality work.
 - The website is designed with mobile access and lower-bandwidth conditions in mind; these conditions should continue to be tested on real devices and connections.
 
