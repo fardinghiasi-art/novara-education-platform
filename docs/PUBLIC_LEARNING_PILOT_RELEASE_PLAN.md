@@ -35,10 +35,12 @@ Anyone should be able to discover NOVARA, open the Learning Hub, and study the a
 
 ### 3. Learning quality
 - [x] Publish the 10-unit Foundation English pilot.
+- [x] Align assessment question counts, option structure and answer-key bounds across English, Dari and Pashto through automated CI checks.
+- [x] Provide a ten-question Unit 10 review with a 7/10 pass threshold.
 - [ ] Obtain native-speaker review of Dari and Pashto interface and instructional translations.
 - [ ] Obtain educator review of lesson sequence, explanations, examples, and assessment.
 - [ ] Record corrections and version the learning materials.
-- [ ] Confirm speech/audio controls and graceful fallback behavior across supported browsers.
+- [ ] Test browser-based speech synthesis controls and graceful fallback behavior across supported browsers; the current Listen controls use device-provided voices, not recorded native-speaker audio.
 
 ### 4. Privacy and responsible presentation
 - [x] Do not require accounts for the public pilot.
