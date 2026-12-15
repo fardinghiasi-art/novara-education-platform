@@ -2,7 +2,7 @@ name: Validate NOVARA public-site JavaScript
 
 on:
   push:
-    branches: [main]
+    branches: [main, "reliability/**"]
     paths:
       - "script.js"
       - "index.html"
