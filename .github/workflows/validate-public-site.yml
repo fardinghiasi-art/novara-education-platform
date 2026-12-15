@@ -5,6 +5,10 @@ on:
     branches: [main]
     paths:
       - "script.js"
+      - "index.html"
+      - "fardin-ghiasi.html"
+      - "official-links.html"
+      - "styles.css"
       - ".github/workflows/validate-public-site.yml"
   pull_request:
     paths:
@@ -41,5 +45,9 @@ jobs:
               raise SystemExit("Founder principle rendering is missing.")
           if 'querySelectorAll(".founder .founder-copy p:not(.role):not(.founder-principle)")' not in source:
               raise SystemExit("Founder paragraph rendering is missing.")
-          print("Multilingual founder biography rendering checks passed.")
+          for page in ("index.html", "fardin-ghiasi.html", "official-links.html"):
+              html = Path(page).read_text(encoding="utf-8")
+              if "wa.me/" in html:
+                  raise SystemExit(f"Unapproved direct WhatsApp contact link remains in {page}.")
+          print("Multilingual founder and public-contact privacy checks passed.")
           PY
