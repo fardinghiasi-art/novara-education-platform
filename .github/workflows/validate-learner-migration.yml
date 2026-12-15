@@ -7,9 +7,6 @@ on:
       - "supabase/migrations/**"
       - ".github/workflows/validate-learner-migration.yml"
   pull_request:
-    paths:
-      - "supabase/migrations/**"
-      - ".github/workflows/validate-learner-migration.yml"
 
 permissions:
   contents: read
