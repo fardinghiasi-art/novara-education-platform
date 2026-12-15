@@ -1,0 +1,45 @@
+name: Validate NOVARA public-site JavaScript
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "script.js"
+      - ".github/workflows/validate-public-site.yml"
+  pull_request:
+    paths:
+      - "script.js"
+      - ".github/workflows/validate-public-site.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate homepage JavaScript syntax
+        run: node --check script.js
+      - name: Check multilingual founder rendering
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          source = Path("script.js").read_text(encoding="utf-8")
+          if "founderText:" in source:
+              raise SystemExit("Legacy single-paragraph founder translation remains.")
+          if source.count("founderParagraphs:") != 3:
+              raise SystemExit("Expected founder paragraph translations for English, Dari and Pashto.")
+          if source.count("founderPrinciple:") != 3:
+              raise SystemExit("Expected founder principle translations for English, Dari and Pashto.")
+          if 'put(".founder .founder-principle",t.founderPrinciple)' not in source:
+              raise SystemExit("Founder principle rendering is missing.")
+          if 'querySelectorAll(".founder .founder-copy p:not(.role):not(.founder-principle)")' not in source:
+              raise SystemExit("Founder paragraph rendering is missing.")
+          print("Multilingual founder biography rendering checks passed.")
+          PY
