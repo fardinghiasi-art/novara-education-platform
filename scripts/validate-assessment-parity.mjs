@@ -9,7 +9,7 @@ function capture(pattern, label) {
   return match[1];
 }
 
-const unitsSource = capture(/const units=(\[[\s\S]*?\]);\s*const courseText=/, "English unit data");
+const unitsSource = capture(/const units\\s*=\\s*(\\[[\\s\\S]*?\\]);/, "English unit data");
 const uiTranslationsSource = capture(/const courseTranslations=(\{[\s\S]*?\});\s*const courseLessonTranslations=/, "course UI translations");
 const lessonTranslationsSource = capture(/const courseLessonTranslations=(\{[\s\S]*?\});\s*function ct\(/, "lesson translations");
 
