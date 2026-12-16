@@ -159,7 +159,7 @@
     const founderParagraphs=document.querySelectorAll(".founder .founder-copy p:not(.role):not(.founder-principle)");
     (t.founderParagraphs||[]).forEach((value,i)=>{if(founderParagraphs[i])founderParagraphs[i].textContent=value;});
     put(".founder .founder-principle",t.founderPrinciple);
-    put("#contact>small",t.contactEyebrow);put("#contact h2",t.contactTitle,true);put("#contact .split>div p:first-child",t.contactText);put(".contact-note",t.contactNote);
+    put("#contact>small",t.contactEyebrow);put("#contact h2",t.contactTitle,true);put("#contact .split>div p:first-child",t.contactText);put("#contact .contact-note",t.contactNote);
     const footerSpan=document.querySelector("footer>span");if(footerSpan){footerSpan.textContent="© "+new Date().getFullYear()+" "+t.footerRights;}
     const back=document.querySelector("footer>a:last-child");if(back)back.textContent=t.backTop;
     picker.value=lang;
