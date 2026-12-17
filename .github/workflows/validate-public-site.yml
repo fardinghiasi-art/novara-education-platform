@@ -4,14 +4,14 @@ on:
   push:
     branches: [main, "reliability/**"]
     paths:
+      - "**.html"
+      - "assets/**"
       - "script.js"
-      - "index.html"
-      - "learning-hub.html"
-      - "foundation-course.html"
-      - "scripts/validate-storage-fallback.mjs"
-      - "fardin-ghiasi.html"
-      - "official-links.html"
       - "styles.css"
+      - "robots.txt"
+      - "sitemap.xml"
+      - "scripts/validate-storage-fallback.mjs"
+      - "scripts/validate-site-links.mjs"
       - ".github/workflows/validate-public-site.yml"
   pull_request:
 
@@ -32,6 +32,8 @@ jobs:
         run: node --check script.js
       - name: Validate browser-storage fallback handling
         run: node scripts/validate-storage-fallback.mjs
+      - name: Validate local page links and sitemap targets
+        run: node scripts/validate-site-links.mjs
       - name: Check multilingual founder rendering
         run: |
           python3 - <<'PY'
