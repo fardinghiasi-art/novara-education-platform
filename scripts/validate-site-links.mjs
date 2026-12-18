@@ -42,7 +42,12 @@ let checked = 0;
 
 for (const page of htmlFiles) {
   const html = await (await import("node:fs/promises")).readFile(join(root, page), "utf8");
-  const attributes = [...html.matchAll(/\b(?:href|src)\s*=\s*(["'])(.*?)\1/gi)];
+  // Inspect static HTML attributes only. Runtime-generated markup inside inline scripts
+  // can contain template strings such as src="assets/" + artwork[index], which are
+  // not literal files and must not be treated as static href/src targets. Keep the
+  // opening script tag so a real external script src is still validated.
+  const staticMarkup = html.replace(/(<script\b[^>]*>)[\s\S]*?<\/script\s*>/gi, "$1");
+  const attributes = [...staticMarkup.matchAll(/\b(?:href|src)\s*=\s*(["'])(.*?)\1/gi)];
 
   for (const match of attributes) {
     const target = localTarget(page, match[2]);
