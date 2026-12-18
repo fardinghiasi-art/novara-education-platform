@@ -140,6 +140,9 @@
     const t = translations[lang] || translations.en;
     document.documentElement.lang = lang === "fa" ? "fa-AF" : lang === "ps" ? "ps-AF" : "en";
     document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+    const mainNavigation = document.querySelector("header nav");
+    if (mainNavigation) mainNavigation.setAttribute("aria-label", lang === "en" ? "Main navigation" : lang === "fa" ? "پیمایش اصلی" : "اصلي غورنۍ");
+    picker.setAttribute("aria-label", lang === "en" ? "Choose language" : lang === "fa" ? "زبان را انتخاب کنید" : "ژبه وټاکئ");
     document.body.classList.toggle("rtl", lang !== "en");
     document.querySelectorAll("[data-en][data-fa][data-ps]").forEach((el) => { el.textContent = el.dataset[lang] || el.dataset.en; });
     document.querySelectorAll("nav a").forEach((a, i) => { if (t.nav[i]) a.textContent = t.nav[i]; });
