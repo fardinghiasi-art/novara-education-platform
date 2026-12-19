@@ -143,3 +143,16 @@ html[dir="rtl"] .profile-portrait:before{left:auto;right:0}
 /* Visible keyboard focus for accessible navigation and controls */
 :where(a,button,select,input,textarea,[tabindex]):focus-visible{outline:3px solid #1f6b52;outline-offset:3px}
 :where(button,select,input,textarea):disabled{cursor:not-allowed}
+
+
+/* NOVARA light, welcoming homepage balance — restrained visual refinement */
+.library{background:#f4f1e9;color:var(--ink);border-top:1px solid #e7e0d3;border-bottom:1px solid #e7e0d3}
+.library h2{color:var(--navy)}
+.library p{color:#626d7b}
+.library>div>small{color:#765d35}
+.btn.light{background:var(--navy);color:#fff}
+.btn.light:hover{background:#203452}
+.founder-statement{background:#edf3ef;color:var(--ink);border-top:1px solid #dce8df;border-bottom:1px solid #dce8df}
+.founder-statement h2{color:var(--navy)}
+.founder-statement p{color:#626d7b}
+@media(max-width:760px){.library{gap:30px}.library .bookcover{margin:12px auto 18px}}
