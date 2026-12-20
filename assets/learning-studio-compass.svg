@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 500" role="img" aria-labelledby="title desc">
+<title id="title">NOVARA Learning Studio compass</title>
+<desc id="desc">An open book at the centre of four connected learning stages: discover, practise, remember and reflect.</desc>
+<defs>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf7"/><stop offset="1" stop-color="#e7e0d1"/></linearGradient>
+ <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3c876d"/><stop offset="1" stop-color="#1e5c4b"/></linearGradient>
+</defs>
+<circle cx="310" cy="248" r="190" fill="none" stroke="#d2b77e" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="3 9"/>
+<circle cx="310" cy="248" r="142" fill="none" stroke="#d2b77e" stroke-opacity=".25" stroke-width="1"/>
+<path d="M310 108 C250 70 190 87 159 130 M462 248 C500 305 466 364 423 390 M310 390 C248 430 185 396 157 354 M158 248 C113 192 147 131 193 105" fill="none" stroke="#c9ae7e" stroke-width="2" stroke-linecap="round"/>
+<g fill="none" stroke="#c9ae7e" stroke-width="1.5"><path d="M310 108 L310 155"/><path d="M462 248 L414 248"/><path d="M310 390 L310 344"/><path d="M158 248 L206 248"/></g>
+<g>
+ <circle cx="310" cy="92" r="42" fill="#203653" stroke="#d5bd8d" stroke-width="2"/>
+ <circle cx="480" cy="248" r="42" fill="url(#emerald)" stroke="#d5bd8d" stroke-width="2"/>
+ <circle cx="310" cy="408" r="42" fill="#203653" stroke="#d5bd8d" stroke-width="2"/>
+ <circle cx="140" cy="248" r="42" fill="url(#emerald)" stroke="#d5bd8d" stroke-width="2"/>
+</g>
+<g fill="none" stroke="#f6f1e5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M292 83 Q310 75 328 83 V106 Q310 98 292 106 Z M310 83 V106"/>
+ <path d="M464 232 L480 220 L496 232 V252 Q480 262 464 252 Z M473 242 L479 248 L489 235"/>
+ <path d="M294 397 Q310 388 326 397 V420 Q310 412 294 420 Z M310 397 V420"/>
+ <path d="M124 248 H156 M140 232 V264 M131 239 L140 232 L149 239 M131 257 L140 264 L149 257"/>
+</g>
+<g fill="#f5efdf" font-family="Georgia,serif" text-anchor="middle" font-size="11" letter-spacing="1.5">
+ <text x="310" y="150">DISCOVER</text><text x="480" y="309">PRACTISE</text><text x="310" y="466">REMEMBER</text><text x="140" y="309">REFLECT</text>
+</g>
+<g>
+ <path d="M211 190 Q261 165 310 196 Q359 165 409 190 L409 310 Q359 285 310 315 Q261 285 211 310 Z" fill="url(#paper)" stroke="#d1b986" stroke-width="2.5"/>
+ <path d="M310 196 V315" stroke="#b99c69" stroke-width="2"/>
+ <path d="M230 211 Q266 196 293 213 M230 230 Q266 215 293 232 M230 249 Q266 234 293 251 M330 213 Q365 196 390 211 M330 232 Q365 215 390 230 M330 251 Q365 234 390 249" fill="none" stroke="#9aa39e" stroke-width="2" stroke-linecap="round"/>
+ <path d="M244 278 Q273 268 294 280 M326 280 Q350 267 376 278" fill="none" stroke="#c6a66b" stroke-width="2" stroke-linecap="round"/>
+</g>
+<circle cx="310" cy="255" r="9" fill="#246b56" stroke="#f7f1e5" stroke-width="2"/>
+</svg>
