@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 760" role="img" aria-labelledby="title desc">
+<title id="title">NOVARA — A world of learning</title><desc id="desc">An original editorial illustration of an open book beneath an architectural arch, with quiet emerald and antique-gold details.</desc>
+<defs><linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#e8e2d5"/></linearGradient><linearGradient id="cover" x2="1" y2="1"><stop stop-color="#203a4d"/><stop offset="1" stop-color="#102238"/></linearGradient><linearGradient id="shade" x2="0" y2="1"><stop stop-color="#e5eee8"/><stop offset="1" stop-color="#cddbd2"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="18"/></filter></defs>
+<rect width="960" height="760" rx="24" fill="#f1eee6"/>
+<path d="M120 620V286C120 112 260 44 480 44s360 68 360 242v334" fill="none" stroke="#c6b38d" stroke-width="2"/>
+<path d="M164 620V300C164 151 282 92 480 92s316 59 316 208v320" fill="none" stroke="#d9d0be" stroke-width="1.5"/>
+<path d="M220 620V330C220 205 319 151 480 151s260 54 260 179v290" fill="url(#shade)" opacity=".48"/>
+<circle cx="700" cy="210" r="58" fill="#c4a46d" opacity=".18"/><circle cx="700" cy="210" r="38" fill="none" stroke="#b99b68" stroke-width="1.5"/>
+<path d="M282 560c85-38 142-40 198-12 56-28 113-26 198 12l-12 94c-80-29-132-29-186-4-54-25-106-25-186 4z" fill="#0f2033" opacity=".12" filter="url(#shadow)"/>
+<path d="M276 512c81-44 143-44 204-12v126c-63-31-126-31-204 8z" fill="url(#paper)" stroke="#b9ad98" stroke-width="2"/>
+<path d="M684 512c-81-44-143-44-204-12v126c63-31 126-31 204 8z" fill="url(#paper)" stroke="#b9ad98" stroke-width="2"/>
+<path d="M480 500v130" stroke="#c4b69f" stroke-width="3"/>
+<path d="M306 535c49-22 92-24 135-10M306 562c48-20 91-22 135-9M306 589c45-18 87-18 135-7M654 535c-49-22-92-24-135-10M654 562c-48-20-91-22-135-9M654 589c-45-18-87-18-135-7" stroke="#b8ae9e" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+<path d="M270 512c82-46 145-46 210-14v-22c-66-34-130-34-210 10z" fill="url(#cover)" stroke="#b99b68" stroke-width="2"/>
+<path d="M690 512c-82-46-145-46-210-14v-22c66-34 130-34 210 10z" fill="url(#cover)" stroke="#b99b68" stroke-width="2"/>
+<path d="M480 476v24" stroke="#b99b68" stroke-width="3"/>
+<path d="M220 666h520" stroke="#b99b68" stroke-width="1.5"/>
+<path d="M270 685h420" stroke="#d4c9b6" stroke-width="1"/>
+<g fill="#173a39"><circle cx="210" cy="250" r="5"/><circle cx="750" cy="360" r="5"/><circle cx="170" cy="420" r="3"/><circle cx="800" cy="500" r="3"/></g>
+<g fill="#8a7654" font-family="Arial,sans-serif" font-size="13" letter-spacing="4"><text x="480" y="718" text-anchor="middle">KNOWLEDGE · PURPOSE · POSSIBILITY</text></g>
+</svg>
