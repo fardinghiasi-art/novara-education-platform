@@ -8,7 +8,7 @@
 
   const translations = {
     en: {
-      nav: ["About", "Learning Hub", "Publications", "Founder", "Contact"],
+      nav: ["About", "Learning Hub", "Global Learning", "Publications", "Founder", "VISANO", "Contact"],
       topline: ["EDUCATION WITHOUT BOUNDARIES", "LEARN BEYOND LIMITS"],
       heroEyebrow: "01 — LEARNING WITHOUT BOUNDARIES",
       heroTitle: "Your next chapter<br><em>starts here.</em>",
@@ -22,9 +22,9 @@
       aboutP2: "With an Afghanistan-aware perspective and an international outlook, NOVARA aims to connect clear learning pathways with the confidence and skills people use in everyday life.",
       programsEyebrow: "03 — LEARNING PROGRAMS",
       programsTitle: "A place to begin.<br><em>A path to become.</em>",
-      programsIntro: "NOVARA's learning pathways are being developed in stages. The following areas describe the platform's educational direction; availability will be announced as each program is ready.",
+      programsIntro: "Start with the Foundation English pilot, currently available as ten guided units. Other learning pathways are clearly marked as in development or planned and will open when ready.",
       cards: [
-        ["01 / LANGUAGE","English & Communication","Planned speaking, thinking and communication development, with structured practice and learner-centred activities.","PROGRAM IN DEVELOPMENT"],
+        ["01 / AVAILABLE COURSE","Foundation English — Module 01","A ten-unit beginner pilot with vocabulary, model language, guided practice and independent tasks.","OPEN THE PILOT"],
         ["02 / LEARNING","Foundational Education","Learning resources designed to support essential knowledge, confidence and progression from the first steps onward.","CONTENT IN DEVELOPMENT"],
         ["03 / PROFESSIONAL","Skills & Growth","Future learning experiences focused on communication, personal development and practical skills.","PLANNED"],
         ["04 / COMMUNITY","Educational Projects","Collaborative activities and initiatives that encourage participation, ideas and learning beyond the classroom.","PLANNED"]
@@ -48,7 +48,7 @@
       backTop: "Back to top ↑"
     },
     fa: {
-      nav: ["درباره ما","مرکز آموزش","انتشارات","بنیان‌گذار","تماس"],
+      nav: ["درباره ما","مرکز آموزش","یادگیری جهانی","انتشارات","بنیان‌گذار","ویزانو","تماس"],
       topline: ["آموزش بدون مرز","فراتر از محدودیت‌ها بیاموزید"],
       heroEyebrow: "۰۱ — یادگیری بدون مرز",
       heroTitle: "فصل تازه زندگی آموزشی شما<br><em>از اینجا آغاز می‌شود.</em>",
@@ -62,9 +62,9 @@
       aboutP2: "نووارا با درنظرداشت واقعیت‌های افغانستان و نگاهی جهانی، می‌کوشد مسیرهای روشن یادگیری را با اعتمادبه‌نفس و مهارت‌های مورد نیاز زندگی روزمره پیوند دهد.",
       programsEyebrow: "۰۳ — برنامه‌های آموزشی",
       programsTitle: "نقطه‌ای برای آغاز؛<br><em>مسیرى برای رشد.</em>",
-      programsIntro: "مسیرهای آموزشی نووارا به‌گونه مرحله‌ای در حال توسعه‌اند. بخش‌های زیر جهت‌گیری آموزشی این پلتفرم را نشان می‌دهند؛ زمان دسترسی به هر برنامه پس از آماده‌شدن آن اعلام خواهد شد.",
+      programsIntro: "یادگیری را با دورهٔ آزمایشی انگلیسی بنیادی آغاز کنید که اکنون در قالب ده واحد آموزشی در دسترس است. مسیرهای دیگر تا زمان آماده‌شدن، به‌روشنی در حال توسعه یا برنامه‌ریزی‌شده معرفی می‌شوند.",
       cards: [
-        ["۰۱ / زبان","زبان انگلیسی و ارتباطات","برنامه‌ای در دست توسعه برای تقویت صحبت‌کردن، تفکر و مهارت‌های ارتباطی با تمرین‌های منظم و فعالیت‌های یادگیرنده‌محور.","در حال توسعه"],
+        ["۰۱ / دوره موجود","انگلیسی بنیادی — ماژول اول","یک دوره آزمایشی ده‌واحدی برای مبتدیان، همراه با واژگان، نمونه زبان، تمرین هدایت‌شده و تکالیف مستقل.","مشاهده دوره"],
         ["۰۲ / یادگیری","آموزش‌های بنیادی","منابع آموزشی برای تقویت دانش اساسی، اعتمادبه‌نفس و پیشرفت از نخستین گام‌ها.","محتوا در حال آماده‌سازی"],
         ["۰۳ / حرفه‌ای","مهارت‌ها و رشد","تجربه‌های آموزشی آینده با تمرکز بر ارتباطات، رشد فردی و مهارت‌های کاربردی.","در برنامه آینده"],
         ["۰۴ / جامعه","پروژه‌های آموزشی","فعالیت‌ها و ابتکارهای مشترک برای تشویق مشارکت، خلاقیت و یادگیری فراتر از صنف.","در برنامه آینده"]
@@ -88,7 +88,7 @@
       backTop: "بازگشت به بالا ↑"
     },
     ps: {
-      nav: ["زموږ په اړه","د زده‌کړې مرکز","خپرونې","بنسټګر","اړیکه"],
+      nav: ["زموږ په اړه","د زده‌کړې مرکز","نړیواله زده‌کړه","خپرونې","بنسټګر","ویسانو","اړیکه"],
       topline: ["له پولو پرته زده کړه","له محدودیتونو هاخوا زده کړه"],
       heroEyebrow: "۰۱ — له پولو پرته زده کړه",
       heroTitle: "ستاسو نوی پړاو<br><em>له همدې ځایه پیلېږي.</em>",
@@ -102,9 +102,9 @@
       aboutP2: "نووارا د افغانستان شرایط په پام کې نیسي او نړیوال لیدلوری لري؛ موخه یې د زده کړې روښانه لارې له هغو مهارتونو او باور سره نښلول دي چې خلک یې په ورځني ژوند کې کاروي.",
       programsEyebrow: "۰۳ — ښوونیز پروګرامونه",
       programsTitle: "د پیل لپاره یو ځای؛<br><em>د ودې لپاره یوه لار.</em>",
-      programsIntro: "د نووارا د زده کړې لارې په پړاوونو کې جوړېږي. لاندې برخې د دې پلاتفورم ښوونیز لوری ښيي؛ د هر پروګرام د چمتو کېدو پر مهال به یې د لاسرسي خبر ورکړل شي.",
+      programsIntro: "د بنسټیزې انګلیسي له ازمایښتي کورس څخه پیل وکړئ چې اوس په لسو لارښوول شویو برخو کې شته. نورې زده‌کړیزې لارې به تر چمتو کېدو پورې د پراختیا یا پلان په حالت کې په روښانه ډول نښه وي.",
       cards: [
-        ["۰۱ / ژبه","انګلیسي او اړیکې","د خبرو، فکر او اړیکو د مهارتونو د پیاوړتیا لپاره د منظم تمرین او زده‌کوونکي‌محورو فعالیتونو پلان شوی پروګرام.","د پراختیا په حال کې"],
+        ["۰۱ / شته کورس","بنسټیزه انګلیسي — لومړی ماډیول","د نويو زده‌کوونکو لپاره لس‌برخیزه ازمایښتي دوره، له لغتونو، بېلګو، لارښوول شویو تمرینونو او خپلواکو دندو سره.","کورس پرانیزئ"],
         ["۰۲ / زده کړه","بنسټیزه زده کړه","ښوونیزې سرچینې چې د بنسټیزې پوهې، باور او له لومړنیو ګامونو څخه د پرمختګ ملاتړ کوي.","منځپانګه چمتو کېږي"],
         ["۰۳ / مسلکي","مهارتونه او وده","راتلونکي زده‌کړیز فرصتونه چې پر اړیکو، شخصي پرمختګ او عملي مهارتونو تمرکز لري.","په پلان کې"],
         ["۰۴ / ټولنه","ښوونیزې پروژې","ګډ فعالیتونه او نوښتونه چې ګډون، نظریې او له ټولګي بهر زده کړه هڅوي.","په پلان کې"]
@@ -145,7 +145,8 @@
     picker.setAttribute("aria-label", lang === "en" ? "Choose language" : lang === "fa" ? "زبان را انتخاب کنید" : "ژبه وټاکئ");
     document.body.classList.toggle("rtl", lang !== "en");
     document.querySelectorAll("[data-en][data-fa][data-ps]").forEach((el) => { el.textContent = el.dataset[lang] || el.dataset.en; });
-    document.querySelectorAll("nav a").forEach((a, i) => { if (t.nav[i]) a.textContent = t.nav[i]; });
+    const navTargets = ["a[href='#about']", "a[href='learning-hub.html']", "a[href='global-learning.html']", "a[href='#library']", "a[href='fardin-ghiasi.html']", "a[href='visano.html']", "a[href='#contact']"];
+    navTargets.forEach((selector, i) => { const link = document.querySelector(selector); if (link && t.nav[i]) link.textContent = t.nav[i]; });
     document.querySelectorAll(".topline span").forEach((el, i) => { if (t.topline[i]) el.textContent = t.topline[i]; });
     put(".hero-copy>small",t.heroEyebrow); put(".hero h1",t.heroTitle,true);
     put(".hero-copy>p",t.heroText);
