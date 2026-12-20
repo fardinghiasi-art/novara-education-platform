@@ -60,7 +60,10 @@ const cards=[
 {p:["Say a two-line introduction using a preferred or fictional name.","با نام دلخواه یا فرضی خود یک معرفی دو جمله‌ای بسازید.","د خوښې یا خیالي نوم په کارولو ځان په دوو جملو کې معرفي کړئ."],a:["Example: “Hello. I’m Sara. I’m a student.” You do not need to share your legal name or private details.","نمونه: Hello. I’m Sara. I’m a student. نیازی به بیان نام رسمی یا اطلاعات شخصی نیست.","بېلګه: Hello. I’m Sara. I’m a student. خپل قانوني نوم یا شخصي معلومات شریکول اړین نه دي."]},
 {p:["Spell a sample name aloud using letter names.","یک نام نمونه را با نام حروف هجی کنید.","یو نمونه نوم د تورو د نومونو په ویلو سره هجي کړئ."],a:["Example: ALI → A–L–I. Say the letter names, not the word sounds.","نمونه: ALI → A–L–I. نام حروف را بگویید، نه صدای واژه را.","بېلګه: ALI → A–L–I. د تورو نومونه ووایئ، نه د کلمې غږونه."]}
 ];
-function readJSON(key,fallback){try{const value=localStorage.getItem(key);return value===null?fallback:JSON.parse(value);}catch(error){return fallback;}}\nfunction readText(key){try{return localStorage.getItem(key)||"";}catch(error){return "";}}\nfunction writeLocal(key,value){try{localStorage.setItem(key,typeof value==="string"?value:JSON.stringify(value));return true;}catch(error){return false;}}\nfunction removeLocal(key){try{localStorage.removeItem(key);}catch(error){}}\nlet lang="en",currentCard=0,answered=false,answers=readJSON("novara-studio-answers",null),note=readText("novara-studio-note"),review=readJSON("novara-studio-review",{});
+function readJSON(key,fallback){try{const value=localStorage.getItem(key);return value===null?fallback:JSON.parse(value);}catch(error){return fallback;}}
+function readText(key){try{return localStorage.getItem(key)||"";}catch(error){return "";}}
+function writeLocal(key,value){try{localStorage.setItem(key,typeof value==="string"?value:JSON.stringify(value));return true;}catch(error){return false;}}
+function removeLocal(key){try{localStorage.removeItem(key);}catch(error){}}\nlet lang="en",currentCard=0,answered=false,answers=readJSON("novara-studio-answers",null),note=readText("novara-studio-note"),review=readJSON("novara-studio-review",{});
 const $=id=>document.getElementById(id);
 function tr(key){return copy[lang][key]}
 function setText(id,key){const e=$(id);if(e)e.textContent=tr(key)}
