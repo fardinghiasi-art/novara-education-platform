@@ -30,7 +30,7 @@ jobs:
           node-version: "22"
       - name: Validate homepage JavaScript syntax
         run: node --check script.js
-      - name: Validate browser-storage fallback handling
+      - name: Validate inline JavaScript in every HTML page\n        run: node scripts/validate-inline-scripts.mjs\n      - name: Validate browser-storage fallback handling
         run: node scripts/validate-storage-fallback.mjs
       - name: Validate local page links and sitemap targets
         run: node scripts/validate-site-links.mjs
