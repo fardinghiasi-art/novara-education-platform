@@ -12,6 +12,7 @@ on:
       - "sitemap.xml"
       - "scripts/validate-storage-fallback.mjs"
       - "scripts/validate-site-links.mjs"
+      - "scripts/validate-inline-scripts.mjs"
       - ".github/workflows/validate-public-site.yml"
   pull_request:
 
