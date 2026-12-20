@@ -156,3 +156,39 @@ html[dir="rtl"] .profile-portrait:before{left:auto;right:0}
 .founder-statement h2{color:var(--navy)}
 .founder-statement p{color:#626d7b}
 @media(max-width:760px){.library{gap:30px}.library .bookcover{margin:12px auto 18px}}
+
+
+/* NOVARA editorial identity system — restrained, image-independent founder presentation */
+:root{--navy:#142238;--gold:#b79a68;--paper:#fbfaf7;--cream:#f2efe8;--ink:#202a37;--muted:#68717d}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:.002em}
+h1,h2,.grid h3,.milestones h3{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+header{background:rgba(251,250,247,.96)}
+.brand b{border-color:#b79a68;color:#b79a68}
+.brand small{color:#806b49}
+.hero{background:linear-gradient(112deg,#f3f0e9 0%,#f8f6f0 64%,#eeebe3 100%)}
+.hero h1{letter-spacing:-.045em}
+.section{scroll-margin-top:24px}
+.founder-identity-panel{position:relative;min-height:410px;max-width:430px;margin:0 auto;padding:30px 32px;background:linear-gradient(145deg,#f5f2eb 0%,#ebe7de 100%);border:1px solid #d8cfbd;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;overflow:hidden;color:var(--navy)}
+.founder-identity-panel:before{content:"";position:absolute;width:270px;height:270px;border:1px solid rgba(183,154,104,.38);border-radius:50%;right:-108px;top:40px;box-shadow:0 0 0 17px rgba(183,154,104,.045),0 0 0 36px rgba(183,154,104,.025)}
+.founder-identity-panel:after{content:"";position:absolute;left:32px;right:32px;bottom:28px;height:1px;background:#d2c7b4}
+.identity-index,.identity-edition{font-size:8px;letter-spacing:.2em;color:#806b49;font-weight:700}
+.identity-monogram{position:relative;z-index:1;margin:54px 0 18px;font:italic 108px/.9 Georgia,serif;letter-spacing:-.09em;color:var(--navy)}
+.identity-rule{width:48px;height:1px;background:var(--gold);margin:0 0 18px}
+.founder-identity-panel strong{position:relative;z-index:1;font:500 19px/1.3 Georgia,serif;letter-spacing:.17em}
+.founder-identity-panel small{position:relative;z-index:1;margin-top:8px;font-size:8px;line-height:1.7;letter-spacing:.13em;color:#626c79}
+.identity-edition{margin-top:42px}
+.bio-identity-panel{min-height:440px;max-width:470px}
+.bio-identity-panel .identity-monogram{font-size:124px}
+.founder-layout{align-items:center}
+.founder-copy h2{letter-spacing:-.035em}
+.founder-principle{background:#f2efe8;border-color:var(--gold)}
+.social-links a{border-color:#d4c6ad}
+.social-links a:hover{background:var(--navy);border-color:var(--navy)}
+@media(max-width:760px){
+ .founder-identity-panel{min-height:340px;padding:26px}
+ .identity-monogram{font-size:92px;margin:42px 0 16px}
+ .bio-identity-panel{min-height:360px}
+ .bio-identity-panel .identity-monogram{font-size:102px}
+ .identity-edition{margin-top:32px}
+ .founder-identity-panel:after{left:26px;right:26px;bottom:24px}
+}
