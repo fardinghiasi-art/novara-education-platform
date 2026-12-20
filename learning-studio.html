@@ -63,7 +63,8 @@ const cards=[
 function readJSON(key,fallback){try{const value=localStorage.getItem(key);return value===null?fallback:JSON.parse(value);}catch(error){return fallback;}}
 function readText(key){try{return localStorage.getItem(key)||"";}catch(error){return "";}}
 function writeLocal(key,value){try{localStorage.setItem(key,typeof value==="string"?value:JSON.stringify(value));return true;}catch(error){return false;}}
-function removeLocal(key){try{localStorage.removeItem(key);}catch(error){}}\nlet lang="en",currentCard=0,answered=false,answers=readJSON("novara-studio-answers",null),note=readText("novara-studio-note"),review=readJSON("novara-studio-review",{});
+function removeLocal(key){try{localStorage.removeItem(key);}catch(error){}}
+let lang="en",currentCard=0,answered=false,answers=readJSON("novara-studio-answers",null),note=readText("novara-studio-note"),review=readJSON("novara-studio-review",{});
 const $=id=>document.getElementById(id);
 function tr(key){return copy[lang][key]}
 function setText(id,key){const e=$(id);if(e)e.textContent=tr(key)}
