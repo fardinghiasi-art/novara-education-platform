@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+<title id="title">NOVARA learning journey</title><desc id="desc">Three connected steps: study, practise and reflect, illustrated as an editorial learning pathway.</desc>
+<rect width="1000" height="300" rx="22" fill="#f3f0e8"/>
+<path d="M160 148H840" stroke="#c7b48e" stroke-width="2" stroke-dasharray="7 10"/>
+<g transform="translate(165 148)"><circle r="72" fill="#fffdf8" stroke="#c5a46a" stroke-width="2"/><path d="M-38-20c16-9 28-9 38-2v50c-10-7-22-7-38 2zM38-20c-16-9-28-9-38-2v50c10-7 22-7 38 2z" fill="none" stroke="#18334a" stroke-width="4"/><path d="M0-22v50" stroke="#1f5c56" stroke-width="3"/><text x="0" y="105" text-anchor="middle" fill="#18334a" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">01 · STUDY</text></g>
+<g transform="translate(500 148)"><circle r="72" fill="#fffdf8" stroke="#1f5c56" stroke-width="2"/><path d="M-38-25h76v48h-76z" fill="#e8eee8" stroke="#1f5c56" stroke-width="3"/><path d="M-20-5h40M-20 8h25" stroke="#18334a" stroke-width="3" stroke-linecap="round"/><path d="M-30 24l-12 16 25-5" fill="#e8eee8" stroke="#1f5c56" stroke-width="3"/><text x="0" y="105" text-anchor="middle" fill="#18334a" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">02 · PRACTISE</text></g>
+<g transform="translate(835 148)"><circle r="72" fill="#fffdf8" stroke="#c5a46a" stroke-width="2"/><path d="M-32 2l21 21 44-50" fill="none" stroke="#1f5c56" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><text x="0" y="105" text-anchor="middle" fill="#18334a" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">03 · REFLECT</text></g>
+</svg>
