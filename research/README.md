@@ -77,7 +77,7 @@ A pair of figures is marked **comparable** only when the material dimensions ali
 - NOVARA has not accessed confidential EMIS microdata.
 - No independent field survey, school verification, learner interview or statistical audit has been conducted.
 - Public summaries may omit technical annexes and detailed disaggregation.
-- The Ministry's public figures and international estimates may use different populations and reference periods.
+- The Ministry's 1447 AH annual achievement figures and international estimates use different reporting contexts and may cover different populations and reference periods.
 - No new national out-of-school estimate is calculated in this project.
 - No claim is made that the 2025 EMIS caveats necessarily apply to the 2026 estimate.
 
@@ -109,7 +109,7 @@ A pair of figures is marked **comparable** only when the material dimensions ali
 - [Structural validator](validate_source_register.py) — checks CSV structure and required metadata; it does not certify the underlying data.
 - [Technical review log](technical-review-log.md) — records what was directly checked, what remains inaccessible or unverified, and the current comparability decisions.
 
-The register currently contains nine source records. The three UNESCO–UNICEF public-release claims have been checked against the primary public release. Ministry-related values remain provisional where the underlying Ministry page or report could not be retrieved in this review. The comparison matrix is an initial screening, not a final statistical reconciliation.
+The register currently contains nine source records. The three UNESCO–UNICEF public-release claims have been checked against the primary public release. Ministry learner figures have been located in an official Ministry-domain indexed release and attributed to its 1447 AH annual reporting context; however, the page could not be opened directly and no underlying statistical table or operational definitions were inspected. The Ministry's separate report index lists a first-quarter 1405 operational-plan PDF, but that file was not accessible in this review. These figures remain methodologically unverified. The comparison matrix is an initial screening, not a final statistical reconciliation.
 
 ## Citation
 
