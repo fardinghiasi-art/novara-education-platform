@@ -1,6 +1,6 @@
 # Technical review log — Afghanistan education evidence
 
-**Review date:** 22 December 2026  
+**Review date:** 22 December 2026 (second source-verification pass)  
 **Research branch:** `research/evidence-observatory-foundation`  
 **Review type:** Public-source desk review; no field verification or access to administrative microdata.
 
@@ -19,7 +19,7 @@ The UNESCO public release was opened and checked. It states:
 - fewer than half of Grade 4 pupils met the stated minimum language proficiency threshold for Grade 3, and around one quarter met the stated mathematics threshold.
 
 ### What remains unverified at technical level
-The linked report record resolves to the UNESCO Digital Library identifier above, but the full report text and technical annex were not retrievable in this review environment. Therefore the following have **not** been independently extracted from the report:
+The UNESCO release page was directly opened and checked (release lines 81–94). Its report link was followed to the UNESCO Digital Library record (identifier PF0000399847), but that record exposed no readable report text in this review environment. The full report and technical annex therefore remain unavailable for page/table-level extraction. Therefore the following have **not** been independently extracted from the report:
 - exact age boundaries and denominator construction for the 53% estimate;
 - population projection source and reference date;
 - treatment of private, religious, community-based and other non-formal provision;
@@ -30,15 +30,15 @@ The linked report record resolves to the UNESCO Digital Library identifier above
 
 ## 2. Afghanistan Ministry of Education — 2026 public figures
 
-**Official Ministry page surfaced in public search:** https://www.moe.gov.af/index.php/dr/node/8679  
-**Official Ministry report index:** https://moe.gov.af/dr/گزارش-ها
+**Official Ministry news release surfaced in indexed official page text:** https://www.moe.gov.af/index.php/dr/node/8679  
+**Official Ministry report index:** https://www.moe.gov.af/index.php/dr/گزارش-ها
 
-The Ministry page's indexed public text reports:
+The official Ministry page's indexed public text reports the following figures and explicitly frames them as activities during **1447 AH**. The page itself could not be opened directly by the browser tool, so the wording below is verified from the Ministry-domain indexed result, not from a downloaded original report:
 - 11,273,785 learners registered in state and private schools;
 - 7,620,640 described as actively engaged in learning;
 - 2,444,752 learners in religious madrasas.
 
-The indexed page identifies the reporting context as activities during 1447 AH. A separate Ministry report index lists a first-quarter 1405 operational-plan progress summary and other reports. The index confirms that Ministry reports are publicly listed, but the relevant PDF attachment could not be retrieved and inspected in this review environment.
+The Ministry's official reports index was directly opened. It lists a first-quarter 1405 operational-plan progress summary, with a PDF attachment at a Ministry-hosted URL. The PDF link was followed, but the file was not accessible to the browser tool. The same index separately lists provincial annual reports and older annual performance documents. The first-quarter 1405 report is not the same document as the 1447 AH annual achievements release, and must not be treated as the underlying source for those three learner figures.
 
 ### Required caution
 These three values must remain separate:
@@ -48,7 +48,7 @@ These three values must remain separate:
 
 The Hijri reporting context (1447 AH) must not be silently treated as identical to the solar year 1405 or to UNESCO's 2025 school-year figure.
 
-**Status:** Ministry-published wording and values located in indexed official page text; source page/PDF not fully inspected. Retain provisional status in the source register until the original report is downloaded and its relevant table, definitions and period are checked.
+**Status:** Official Ministry-domain indexed release wording and values located; reporting period 1447 AH identified. Direct page retrieval failed, and no detailed statistical table or technical definitions were inspected. The values are attributable to the Ministry's public statement but remain methodologically unverified. Do not label them independently validated.
 
 ## 3. Ministry response as reported by TOLOnews
 
@@ -77,11 +77,12 @@ No national total, revised out-of-school rate, or reconciled learner count is ca
 
 ## 5. Next verification requirements
 
-1. Obtain and inspect the full UNESCO–UNICEF 2026 report and technical annex; record exact page/table references.
-2. Obtain the Ministry's original annual/1447 report and the underlying table for the 11,273,785 / 7,620,640 / 2,444,752 values.
-3. Obtain the Ministry's original response to the 53% estimate, if publicly available.
-4. Compare exact reporting periods, age/grade scopes, institution coverage, duplicate treatment and operational definitions.
-5. Update the source register and comparability matrix only when the relevant original evidence has been inspected.
+1. Obtain the full UNESCO–UNICEF 2026 report and technical annex through an accessible copy; record exact page/table references.
+2. Obtain a readable copy of the Ministry's 1447 AH annual achievements release or its underlying statistical table for the three learner figures.
+3. Separately obtain and inspect the Ministry's first-quarter 1405 operational-plan progress PDF; do not conflate it with the 1447 AH annual release.
+4. Obtain the Ministry's original response to the 53% estimate, if publicly available.
+5. Compare exact reporting periods, age/grade scopes, institution coverage, duplicate treatment and operational definitions.
+6. Update the source register and comparability matrix only when the relevant original evidence has been inspected.
 
 ## 6. Research integrity note
 
