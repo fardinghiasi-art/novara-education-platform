@@ -100,6 +100,16 @@ A pair of figures is marked **comparable** only when the material dimensions ali
 - UNESCO Institute for Statistics, education data and methodology: https://uis.unesco.org/
 - UNICEF Data, education indicators and methodology: https://data.unicef.org/topic/education/
 
+
+## Working research files
+
+- [Source register](source-register.csv) — source-attributed claims and verification caveats.
+- [Data dictionary](DATA_DICTIONARY.md) — field definitions and comparability rules.
+- [Comparability matrix](comparability-matrix.csv) — initial indicator-pair assessments; unresolved pairs remain explicitly undetermined.
+- [Structural validator](validate_source_register.py) — checks CSV structure and required metadata; it does not certify the underlying data.
+
+The register currently contains nine source records. The three UNESCO–UNICEF public-release claims have been checked against the primary public release. Ministry-related values remain provisional where the underlying Ministry page or report could not be retrieved in this review. The comparison matrix is an initial screening, not a final statistical reconciliation.
+
 ## Citation
 
 Ghiasi, F. (2026). *NOVARA Education Evidence Observatory: Afghanistan — Public-source research foundation*. NOVARA, independent educational initiative. Working research documentation; not peer reviewed.
