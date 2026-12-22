@@ -107,6 +107,7 @@ A pair of figures is marked **comparable** only when the material dimensions ali
 - [Data dictionary](DATA_DICTIONARY.md) — field definitions and comparability rules.
 - [Comparability matrix](comparability-matrix.csv) — initial indicator-pair assessments; unresolved pairs remain explicitly undetermined.
 - [Structural validator](validate_source_register.py) — checks CSV structure and required metadata; it does not certify the underlying data.
+- [Technical review log](technical-review-log.md) — records what was directly checked, what remains inaccessible or unverified, and the current comparability decisions.
 
 The register currently contains nine source records. The three UNESCO–UNICEF public-release claims have been checked against the primary public release. Ministry-related values remain provisional where the underlying Ministry page or report could not be retrieved in this review. The comparison matrix is an initial screening, not a final statistical reconciliation.
 
