@@ -23,6 +23,21 @@
 
 @media(max-width:800px){.course-shell{grid-template-columns:1fr}.course-sidebar{position:relative;height:auto;border-right:0;border-bottom:1px solid #e3ddd1;padding:20px 6%}.unit-nav{grid-template-columns:repeat(2,1fr)}.unit-nav button{padding:8px 6px}.course-main{padding:32px 6%}.objectives{grid-template-columns:1fr}.course-top{align-items:flex-start;flex-direction:column}}
 @media(max-width:430px){.unit-nav{grid-template-columns:1fr 1fr}.nav-label{font-size:12px}.course-intro{padding:32px 6%}.vocab{font-size:10px}.vocab td,.vocab th{padding:9px 7px}}
+/* Keep the Foundation cover in normal flow on narrow screens so it cannot
+   overlap the course description or the unit/delivery metadata. */
+@media(max-width:760px){
+ .course-intro{padding-left:6%;padding-right:6%;padding-top:30px}
+ .course-intro-visual{position:relative;display:block;right:auto;top:auto;width:min(116px,34vw);max-width:100%;height:auto;margin:18px 0 18px auto;box-shadow:6px 7px 0 rgba(183,154,112,.38)}
+ .course-intro p{max-width:100%;clear:both}
+ .course-meta{align-items:stretch}
+ .course-meta span{max-width:100%;line-height:1.55}
+}
+@media(max-width:430px){
+ .course-intro-visual{width:min(104px,30vw);margin-top:14px;margin-bottom:14px}
+ .course-meta span{font-size:8px;padding:7px 8px}
+}
+html[dir="rtl"] .course-intro-visual{margin-left:0;margin-right:auto}
+
 @media print{header,.topline,.course-sidebar,.course-top,.lesson-actions,.course-footer{display:none!important}.course-shell{display:block}.lesson-panel{display:block!important;break-after:page}.course-main{padding:0}.course-intro{print-color-adjust:exact}}
 
 html[dir="rtl"] .course-shell{direction:rtl}
