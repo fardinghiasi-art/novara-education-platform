@@ -22,6 +22,20 @@ html[dir="rtl"] .learner-progress{text-align:right}
 html[dir="rtl"] .progress-meta{direction:rtl}
 @media(max-width:760px){.learner-progress{grid-template-columns:1fr;padding:22px}.learner-progress h2{font-size:25px}}
 @media(max-width:760px){.hub-hero{padding:48px 8%}.hub-wrap{padding:42px 8%}.path-card{grid-template-columns:1fr;padding:24px}.unit-list{grid-template-columns:1fr}.unit{gap:10px}.unit-status{font-size:7px}}
+/* Tablet and narrow-desktop layout: wrap the full navigation and prevent
+   unit status labels from forcing grid columns beyond the viewport. */
+@media(max-width:900px){
+ header{height:auto;min-height:86px;padding:18px 6%;flex-wrap:wrap;gap:14px}
+ header nav{order:3;width:100%;min-width:0;flex-wrap:wrap;justify-content:flex-start;gap:12px 20px}
+ header select{margin-left:auto}
+ .hub-hero{padding-left:7%;padding-right:7%}
+ .hub-wrap{padding-left:7%;padding-right:7%}
+ .path-card{grid-template-columns:1fr}
+ .unit-list{grid-template-columns:1fr}
+ .unit{min-width:0;flex-wrap:wrap}
+ .unit-status{margin-left:0;white-space:normal}
+}
+
 </style>
 <meta property="og:type" content="website">
 <meta property="og:title" content="Learning Hub | NOVARA">
