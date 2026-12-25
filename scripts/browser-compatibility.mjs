@@ -34,12 +34,31 @@ for (const [engineName, engine] of engines) {
         if (!response || !response.ok()) {
           failures.push(`${engineName} / ${viewport.name} / ${path}: HTTP ${response?.status() ?? "no response"}`);
         } else {
-          const metrics = await page.evaluate(() => ({
-            viewportMeta: Boolean(document.querySelector('meta[name="viewport"]')),
-            documentWidth: document.documentElement.scrollWidth,
-            windowWidth: window.innerWidth,
-            bodyVisible: Boolean(document.body && document.body.getBoundingClientRect().height)
-          }));
+          await page.waitForTimeout(100);
+          const metrics = await page.evaluate(() => {
+            const offenders = [...document.querySelectorAll("body *")]
+              .map(element => {
+                const rect = element.getBoundingClientRect();
+                return {
+                  tag: element.tagName.toLowerCase(),
+                  id: element.id || "",
+                  className: typeof element.className === "string" ? element.className : "",
+                  left: Math.round(rect.left),
+                  right: Math.round(rect.right),
+                  width: Math.round(rect.width)
+                };
+              })
+              .filter(item => item.right > window.innerWidth + 2 || item.left < -2)
+              .sort((a, b) => b.right - a.right)
+              .slice(0, 5);
+            return {
+              viewportMeta: Boolean(document.querySelector('meta[name="viewport"]')),
+              documentWidth: document.documentElement.scrollWidth,
+              windowWidth: window.innerWidth,
+              bodyVisible: Boolean(document.body && document.body.getBoundingClientRect().height),
+              offenders
+            };
+          });
           if (!metrics.viewportMeta) failures.push(`${engineName} / ${path}: missing viewport meta`);
           if (metrics.documentWidth > metrics.windowWidth + 2) failures.push(`${engineName} / ${viewport.name} / ${path}: horizontal overflow (${metrics.documentWidth}px > ${metrics.windowWidth}px)`);
           if (!metrics.bodyVisible) failures.push(`${engineName} / ${path}: empty or invisible body`);
