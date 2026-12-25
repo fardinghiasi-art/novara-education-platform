@@ -4,6 +4,8 @@ NOVARA is an emerging independent, multilingual learning initiative founded by A
 
 **The public website is the main destination. GitHub is the technical workspace, not the learner experience.**
 
+**Current release: Public Learning Pilot 0.1 (25 December 2026).** This is an open-access 10-unit beginner Foundation English pilot, not a complete learning-management system. See the [release scope and limitations](docs/PUBLIC_LEARNING_PILOT_RELEASE_0_1.md).
+
 ## Start here
 
 - **[NOVARA — Main Website](https://fardinghiasi-art.github.io/novara-education-platform/)**
