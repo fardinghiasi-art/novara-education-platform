@@ -268,3 +268,21 @@ a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(
  .hero h1{font-size:42px}
 }
 @media(prefers-reduced-motion:reduce){.grid article,.unit,.btn,.primary-link{transition:none}}
+
+
+/* Learning-first homepage actions and course facts */
+.hero-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:22px}
+.hero-actions .btn{margin-top:0}
+.hero-secondary-link{display:inline-flex;align-items:center;gap:9px;color:var(--navy);font-size:11px;font-weight:650;text-decoration:none;border-bottom:1px solid #b79a68;padding:10px 0}
+.hero-secondary-link span{color:#8a7047;font-size:16px;transition:transform .2s ease}
+.hero-secondary-link:hover span{transform:translateX(3px)}
+.hero-proof{display:flex;flex-wrap:wrap;gap:0;margin-top:30px;padding-top:17px;border-top:1px solid #d9d1c3;max-width:510px}
+.hero-proof>span{display:flex;flex-direction:column;gap:3px;padding:0 17px;border-left:1px solid #d9d1c3}
+.hero-proof>span:first-child{padding-left:0;border-left:0}
+.hero-proof strong{font:600 15px Georgia,serif;color:var(--navy)}
+.hero-proof small{font-size:8px!important;letter-spacing:.08em!important;color:#68717d!important;font-weight:500!important}
+html[dir="rtl"] .hero-proof>span{border-left:0;border-right:1px solid #d9d1c3}
+html[dir="rtl"] .hero-proof>span:first-child{padding-left:17px;padding-right:0;border-right:0}
+html[dir="rtl"] .hero-secondary-link span{transform:scaleX(-1)}
+@media(max-width:760px){.hero-actions{gap:13px}.hero-proof{gap:14px 0;margin-top:24px}.hero-proof>span{padding:0 11px}.hero-proof strong{font-size:13px}.hero-proof small{font-size:7px!important}}
+@media(max-width:390px){.hero-proof{justify-content:space-between}.hero-proof>span{padding:0 7px}.hero-proof strong{font-size:11px}}
