@@ -1,0 +1,33 @@
+name: NOVARA public-site availability monitor
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/public-site-smoke-check.py"
+      - ".github/workflows/public-site-smoke.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: novara-public-site-smoke
+  cancel-in-progress: true
+
+jobs:
+  public-site-smoke:
+    name: Check public pages and sitemap
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check public NOVARA pages
+        run: python scripts/public-site-smoke-check.py
