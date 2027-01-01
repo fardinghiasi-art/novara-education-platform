@@ -3,11 +3,9 @@
 **Purpose:** Prepare the existing NOVARA website as a public, open-access learning pilot before considering learner accounts, cloud progress sync, or paid infrastructure.
 
 ## Release principle
-
 Anyone should be able to discover NOVARA, open the Learning Hub, and study the available lessons without creating an account. The current pilot is a public learning resource, not a complete school, accredited institution, or organization-backed program.
 
 ## Current public assets
-
 - Main website: https://fardinghiasi-art.github.io/novara-education-platform/
 - Learning Hub: https://fardinghiasi-art.github.io/novara-education-platform/learning-hub.html
 - Foundation English Module 01: https://fardinghiasi-art.github.io/novara-education-platform/foundation-course.html
@@ -58,7 +56,6 @@ Anyone should be able to discover NOVARA, open the Learning Hub, and study the a
 - [ ] Preserve NOVARA's independent identity and clarify ownership and maintenance responsibilities before any transfer or donation.
 
 ## Deferred — not required for this public pilot
-
 - Supabase or another hosted database.
 - Learner registration and sign-in.
 - Cross-device progress synchronization.
@@ -68,13 +65,20 @@ Anyone should be able to discover NOVARA, open the Learning Hub, and study the a
 These can be considered later if a demonstrated need, a maintenance plan, and appropriate privacy safeguards justify them.
 
 ## Completed public identity and privacy work
-
 - [x] Publish a visitor-facing official links directory for the website, Learning Hub, course, founder biography and confirmed founder social profiles.
 - [x] Connect the public links directory and privacy notice from the main website footer.
 - [x] Add the new public pages to the sitemap.
 - [x] Update the repository README so the public website and learner entry point are clearly distinguished from the technical repository.
 - [ ] Visually verify the latest pages on a real browser and mobile device; Pages deployment jobs have succeeded, but independent live-page inspection is still outstanding.
 
-## Release status
+## Verification record — 1 January 2027
+- Added the public publication page `foundation-module-01.html` to `sitemap.xml` (16 unique URLs; no duplicate entries).
+- Change commit: `d22d17768145dccf312f45327687f5b85f02ecfb`.
+- Automated checks associated with that commit completed successfully:
+  - Cross-browser and responsive QA, run `53171510300` (browser-compatibility job passed).
+  - Public-site JavaScript validation, run `53171510265` (JavaScript, storage fallback, local links, sitemap targets, and multilingual founder rendering checks passed).
+- These are automated repository checks. They do not establish that every page is currently reachable on the public deployment, that a physical iPhone has been tested, or that translations and learning content have received independent expert review.
+- Direct live-site inspection from this review was unavailable; deployment visibility and Google indexing remain unconfirmed here.
 
+## Release status
 This document is a work plan, not a claim that all checks have passed. The public pilot should be described as an evolving independent educational initiative until the outstanding content, accessibility, privacy, and operational reviews are completed.
